@@ -1,0 +1,371 @@
+[
+ {
+  "id": "E02-01",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Was ist das oberste Einsatzziel bei Verkehrsunfällen?",
+  "a": "Eine patientenorientierte, technisch-medizinische Rettung, um das Überleben und eine möglichst vollständige Rehabilitation zu sichern. Die Zeit zwischen Unfall und professioneller Versorgung ist möglichst kurz zu halten.",
+  "m": "Patient im Fokus",
+  "e": "Rettungsmaßnahmen werden dem Verletzungsmuster und den äußeren Umständen angepasst, unter Beachtung der Einsatzgrundsätze, UVV und FwDV.",
+  "src": "Fachinfo VU PKW 1"
+ },
+ {
+  "id": "E02-02",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Lage liegt dem Modul zugrunde, und was wird laut ABek alarmiert?",
+  "a": "„Verkehrsunfall PKW, Fahrzeug gegen Baum, steht auf allen vier Rädern, Person eingeklemmt“ (THL 3, VU, 1 oder 2 PKW, Person eingeklemmt). Alarmiert werden: 2 hydraulische Rettungssätze, 500 l Löschwasser, Feuerwehr-Einsatzleiter, Personal in Stärke von 2 Staffeln.",
+  "m": "2 Rettungssätze, 500 l, EL, 2 Staffeln",
+  "e": "Das TSF der örtlichen Feuerwehr trifft zuerst ein, das HLF 10 rückt zeitversetzt nach.",
+  "src": "Fachinfo 2"
+ },
+ {
+  "id": "E02-03",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Was unterscheidet einen nicht-kritischen von einem kritischen Patienten?",
+  "a": "Nicht-kritisch: Verletzungen ohne unmittelbaren negativen Einfluss auf die Vitalfunktionen, und auch nicht zu erwarten. Kritisch: Verletzungen, die die Vitalfunktionen einschränken (z. B. schweres Schädel-Hirn-Trauma) oder dies zeitnah erwarten lassen. Die Einschätzung bezieht sich primär auf Vitalfunktionen.",
+  "m": "Vitalfunktionen entscheiden",
+  "e": "",
+  "src": "Fachinfo 2.1.1"
+ },
+ {
+  "id": "E02-04",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Was ist der Unterschied zwischen eingeklemmter und eingeschlossener Person (DIN 14011)?",
+  "a": "Eingeklemmt: ganz oder teilweise zwischen Gegenständen eingeklemmt und kann sich nicht selbst befreien. Eingeschlossen: in der Bewegungsfreiheit eingeschränkt und kann sich nicht selbst befreien.",
+  "m": "eingeklemmt = zwischen Gegenständen, eingeschlossen = eingeengt",
+  "e": "",
+  "src": "Fachinfo 2.1.1"
+ },
+ {
+  "id": "E02-05",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Rettungsmodi gibt es, und was bestimmt sie?",
+  "a": "Der Zustand des Patienten bestimmt den Rettungsmodus. Schnelle (zeitkontrollierte) Rettung: Patient bei Bewusstsein, ansprechbar, Vitalfunktionen vorhanden, nicht lebensbedrohlich verletzt; patientenschonend mit taktischen Maßnahmen (Stabilisierung, Glas-/Batteriemanagement, ggf. Immobilisation, achsengerechte Rettung), Zeitvorgabe in Minuten vom Rettungsdienst. Sofortrettung: lebensbedrohliche Umgebung (z. B. Brand), lebensbedrohliche unkontrollierte Blutung, bewusstlos, ohne Vitalfunktion/reanimationspflichtig; weitere Schädigungen werden in Kauf genommen.",
+  "m": "schnell vs. sofort",
+  "e": "Auch bei der schnellen Rettung muss jede Rettung so zügig wie möglich erfolgen. Verschlechtert sich der Zustand, kann aus schnell Sofortrettung werden.",
+  "src": "Fachinfo 2.1.2, 4.1.1"
+ },
+ {
+  "id": "E02-06",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Ansatzpunkte für Rettungsgeräte gibt es am PKW?",
+  "a": "Verbindungen von Säulen und Holmen, Türschlösser und Scharniere, Sicherheitsgurt (Gurtschlösser/Höhenverstellung), Feststellbremse/Mitteltunnel, Sitzbefestigungen, Armaturenbrett-Querträger. Hochfeste Bereiche stehen im Rettungsdatenblatt.",
+  "m": "Säule/Holm, Schloss/Scharnier, Gurt, Tunnel, Sitz, Querträger",
+  "e": "",
+  "src": "Fachinfo 2.1.3"
+ },
+ {
+  "id": "E02-07",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Fahrzeugbegriffe muss man kennen (Karosserie)?",
+  "a": "A-, B-, C-Säule, Dachholm, Dach, Front-/Heck-/Seitenscheibe, Motorhaube, Heckdeckel, vordere/hintere Tür, Seitenwand, Kotflügel, Radlauf, Schweller, Stoßfänger; Fahrerseite und Beifahrerseite, Front und Heck.",
+  "m": "A-B-C-Säule",
+  "e": "Eindeutige Kommunikation und richtiges Ansetzen der Geräte erfordern diese Begriffe.",
+  "src": "Fachinfo 2.1.3"
+ },
+ {
+  "id": "E02-08",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wie hoch sind die Sicherheitsabstände bei nicht ausgelösten Airbags (30-60-90-Regel)?",
+  "a": "30 cm zu Seiten- und Kopfairbags, 60 cm zu Fahrerairbags, 90 cm zu Beifahrerairbags. Ist das nicht möglich: Aufenthaltsdauer minimieren. Keine Geräte im Auslösebereich ablegen. Rückhaltevorrichtungen für Airbags kritisch betrachten.",
+  "m": "30 – 60 – 90",
+  "e": "Sicherheitssysteme lösen teilweise selbst bei schweren Kollisionen nicht aus. Luftsäcke ausgelöster Airbags können weggedrückt oder abgeschnitten werden (Gurtmesser).",
+  "src": "Fachinfo 2.1.4"
+ },
+ {
+  "id": "E02-09",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Warum sollte man den Sicherheitsgurt frühzeitig ablegen oder durchtrennen?",
+  "a": "Um Gefahren durch ein eventuelles Auslösen des Gurtstraffers (Gasgenerator oder Feder) zu vermeiden. Durchtrennen z. B. mit Schere aus dem Verbandkasten oder mit Gurtmesser.",
+  "m": "Gurtstraffer",
+  "e": "",
+  "src": "Fachinfo 2.1.4"
+ },
+ {
+  "id": "E02-10",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Soll man die Batterie vor der Rettung abklemmen?",
+  "a": "Nein, ein grundsätzliches Abklemmen vor Abschluss der Menschenrettung wird nicht empfohlen (Fensterheber, Sitz-/Lenkradverstellung, Feststellbremse, Sitzheizung etc. helfen der Rettung; moderne Fahrzeuge haben mehrere Batterien und Sicherheitstrennungen). Einer Brandentstehung begegnet man mit 2-fachem Brandschutz. Abklemmen vor Übergabe an Polizei/Abschlepper lageabhängig. Immer zuerst den Masseanschluss abklemmen.",
+  "m": "nicht vor der Rettung, Masse zuerst",
+  "e": "Das Rettungsdatenblatt hilft beim Auffinden der Batterien.",
+  "src": "Fachinfo 2.1.4, 3.2.8"
+ },
+ {
+  "id": "E02-11",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wie erkennt man alternative Antriebe? Was bedeutet die AUTO-Regel?",
+  "a": "A = Austretende Betriebsstoffe (hören, riechen, sehen: Zisch-/Knattergeräusche, Gasgeruch, Lachen/Nebel), U = Unterboden, Kofferraum, Motorhaube erkunden (Gastanks, orange Hochvoltleitungen), T = Tankdeckel öffnen (QR-Code, alternative Betankungs-/Ladesysteme, mehrere Tankdeckel), O = Oberfläche absuchen (kein Auspuff, Beschriftungen/Erkennungszeichen, Überdruckventile).",
+  "m": "AUTO",
+  "e": "Das Rettungsdatenblatt erleichtert das Auffinden der Sicherheitseinrichtungen.",
+  "src": "Fachinfo 2.1.5, 3.1.3"
+ },
+ {
+  "id": "E02-12",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Was ist ein Rettungsdatenblatt, und wo findet man es?",
+  "a": "Auch „Rettungskarte“: zeigt Ansatzpunkte für Geräte, Position von Sicherheitseinrichtungen (z. B. Airbags) und Gefahrenquellen (z. B. Hybrid). Ausgedruckt im Fahrzeug (empfohlen: Fahrer-Sonnenblende), per QR-Code am Fahrzeug (Säulen oder im Tankdeckel), per Kennzeichenabfrage über die ILS oder über die App „Euro Rescue“.",
+  "m": "Sonnenblende, QR, ILS, App",
+  "e": "",
+  "src": "Fachinfo 2.1.6, 3.1.3"
+ },
+ {
+  "id": "E02-13",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wie ist der Zeitansatz zur Befreiung einer eingeklemmten Person?",
+  "a": "Möglichst innerhalb von 20 Minuten. Zur besseren Zeitkontrolle kann die Eintreffzeit mit Markierungsstift am Unfallfahrzeug notiert werden.",
+  "m": "20 Minuten",
+  "e": "Die Maßnahmen laufen in der Realität parallel (Einsatz mit Bereitstellung), nicht chronologisch.",
+  "src": "Fachinfo 3.2.5, 2.2"
+ },
+ {
+  "id": "E02-14",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wie wird das ersteintreffende TSF aufgestellt?",
+  "a": "Entscheidung nah oder mit Abstand: Nähe = kurze Wege für schwere Geräte; Abstand = Fahrzeug übernimmt Warnfunktion und schafft abgesicherten Arbeitsbereich, nachrückende Fahrzeuge brauchen Aufstellfläche. Parallel zur Fahrbahn, Abblendlicht, blaues Blinklicht, Warnblinklicht, Heckwarnsystem an. Frontblitzer aus (blenden die Einsatzkräfte). Lenkung zur verkehrsabgewandten Seite einschlagen. Neupositionierung möglichst vermeiden.",
+  "m": "parallel, Frontblitzer aus, Lenkung weg",
+  "e": "Im Übungsszenario ca. 30 m Abstand zum Unfallfahrzeug, Bereich dazwischen für Fahrzeuge mit hydraulischem Rettungssatz freihalten.",
+  "src": "Fachinfo 3.1.1"
+ },
+ {
+  "id": "E02-15",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Was gehört in die Lagemeldung auf Sicht?",
+  "a": "Alarmbild und Adresse bestätigen oder korrigieren (ggf. Nachforderung), erste kurze Lageeinschätzung, Anzahl/Art/Zustand der Fahrzeuge, Brandgeschehen/Rauch erkennbar?, Gefahrgut beteiligt? Sofort nach Eintreffen, spätestens nach der ersten Erkundung. Der Maschinist kann damit beauftragt werden.",
+  "m": "Adresse, Lage, Fahrzeuge, Brand, Gefahrgut",
+  "e": "Sie bestätigt dem Disponenten den Notruf und liefert die tatsächliche Situation.",
+  "src": "Fachinfo 3.1.2"
+ },
+ {
+  "id": "E02-16",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wie läuft die Lagefeststellung (Erkundung) in vier Phasen ab?",
+  "a": "1. Frontalansicht (auf dem Weg: hören, riechen, sehen; Verkehr, Fahrzeuge, Schäden). 2. Befragung (von vorne annähern, um Kopfbewegungen zu vermeiden; Zeugen/Insassen: Anzahl Personen, Gesundheitszustand, Beladung). 3. Innenansicht (Zustand und Schwere der Einklemmung, weitere Insassen, Beladung/Gefahren, Rettungsdatenblatt). 4. Gesamtübersicht (Umgebung absuchen, ggf. WBK, auslaufende Betriebsmittel/Brandgefahr, AUTO-Regel, Topografie).",
+  "m": "Front, Befragung, Innen, Gesamt",
+  "e": "Der Einheitsführer nimmt dazu einen Trupp (Angriffstrupp) mit, der unterstützt oder Erste Hilfe übernimmt. Patienten müssen umgehend und permanent bis zur Übergabe an den Rettungsdienst betreut werden.",
+  "src": "Fachinfo 3.1.3"
+ },
+ {
+  "id": "E02-17",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Was bedeutet das ABS-Merkwort?",
+  "a": "A = Absichern der Einsatzstelle, B = Brandschutz sicherstellen, S = Stabilisieren der Lage (Patient und Fahrzeug). Es legt die Prioritäten der Erstmaßnahmen fest. Die Beurteilung der Stabilität obliegt dem eingeteilten oder ersteintreffenden Einheitsführer.",
+  "m": "ABS",
+  "e": "Bei Einsatz mit Bereitstellung führt die Mannschaft die ABS-Erstmaßnahmen parallel zur Erkundung durch den Einheitsführer durch.",
+  "src": "Fachinfo 3.1.4"
+ },
+ {
+  "id": "E02-18",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wie viel Brandschutz ist sicherzustellen und womit?",
+  "a": "Mindestens 2-fach (i. d. R. Pulver und Wasser). TSA: 1 tragbarer Feuerlöscher ABC-Pulver (1-fach). TSF: Feuerlöscher plus gefüllte Kübelspritze (2-fach). HLF 10 ergänzt mit Schnellangriffseinrichtung. Bei erhöhter Brandgefahr oder ABC-Einsätzen zusätzlich CO2-Löscher oder Schaumangriff (3-fach).",
+  "m": "2-fach: Pulver + Wasser",
+  "e": "",
+  "src": "Fachinfo 3.2.2, 4.2.1"
+ },
+ {
+  "id": "E02-19",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Mittel zur Verkehrsabsicherung haben TSA und TSF?",
+  "a": "TSA: 2 Warndreiecke, 2 Warnleuchten. TSF: 2 Warndreiecke, 2 Warnleuchten, 4 Leitkegel.",
+  "m": "TSA 2+2, TSF 2+2+4",
+  "e": "Mehr dazu im Ausbildungspaket Verkehrsabsicherung (Ergänzungsmodul 08).",
+  "src": "Fachinfo 3.2.1"
+ },
+ {
+  "id": "E02-20",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wie wird das Fahrzeug stabilisiert?",
+  "a": "Zwei Teile: Sichern gegen Wegrollen (beidseitig an der nicht gelenkten Achse, jeweils vor und hinter dem Rad; Unterlegkeile, Stützkrümmer, Druckschläuche) und Unterbauen (an mindestens drei Punkten des Schwellers auf Höhe der Säulen, z. B. A- und C-Säule Fahrerseite und B-Säule Beifahrerseite; ohne Anheben; Druckschläuche, Schlauchbrücken, Formhölzer, Unterbaumaterial). Der Unterbau ist regelmäßig auf Wirksamkeit zu prüfen.",
+  "m": "Wegrollen + Unterbauen (3 Punkte)",
+  "e": "Unterbauen leitet die Kräfte der hydraulischen Geräte in den Untergrund ab und schafft Widerlager. Einfache Mittel sind keine bestimmungsgemäße Verwendung: Gerätewart prüft, ggf. aussondern. Der Innere Retter kann schon nach dem Sichern gegen Wegrollen einsteigen.",
+  "src": "Fachinfo 3.2.3, Stabilisieren"
+ },
+ {
+  "id": "E02-21",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Maßnahmen im Fahrzeug gehören zum Sichern gegen Wegrollen?",
+  "a": "Feststellbremse betätigen, Schalthebel in „P“ bzw. Gang einlegen, Zündung abschalten (Zündschlüssel nur bei Bedarf abziehen und zentral aufbewahren, z. B. auf der Frontscheibe, oder Start-/Stop-Knopf drücken). Achtung: Kann Komfortfunktionen aktivieren (Sitz-/Lenkradverstellung).",
+  "m": "Bremse, P, Zündung",
+  "e": "Zusätzlich Warnblinkanlage einschalten.",
+  "src": "Fachinfo 3.2.3, 3.2.5"
+ },
+ {
+  "id": "E02-22",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wie schafft man einen Erstzugang, wenn keine Tür aufgeht und alle Scheiben intakt sind?",
+  "a": "Eine Scheibe mit möglichst großem Abstand zum Patienten zerstören, mit möglichst spitzem Bauteil in einer Ecke ansetzen (Axt, Hebel-/Brechwerkzeug, Spalthammer, Schachthaken), das Zerstören dem Verunfallten ankündigen. Splitter des ESG nach außen drücken, Kantenschutz einsetzen (z. B. Fußmatte). Alternativ Tür oder Kofferraumklappe gewaltsam öffnen. Einfachster Zugang ist eine offene Tür, Alternative Heckklappe/Kofferraum.",
+  "m": "ankündigen, Ecke, nach außen",
+  "e": "",
+  "src": "Fachinfo 3.1.5, 3.2.4"
+ },
+ {
+  "id": "E02-23",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wer wird Innerer Retter, und welche PSA trägt er?",
+  "a": "Geeignete Einsatzkräfte (psychische Eignung und Tagesform zählen; er entscheidet selbst: Will und kann ich Innerer Retter sein?). Erweiterte PSA mindestens Gesichtsschutz zum Helm (Klappvisier); alle mit möglichem Patientenkontakt tragen Infektionsschutzhandschuhe (unter den Feuerwehrschutzhandschuhen, bei Patientenmaßnahmen statt dieser). Ausrüstung: Verbandkasten (DIN 14142) oder Notfalltasche/-rucksack (DIN 13155), Handscheinwerfer.",
+  "m": "Visier, Infektionsschutz, Eignung",
+  "e": "FwDV 3 Kap. 7.2: Eine zu rettende Person soll bis zur Übergabe an den Rettungsdienst nicht ohne Betreuung sein, die Erstversorgung (mindestens Erste Hilfe) hat oberste Priorität.",
+  "src": "Fachinfo 3.2.5, Innerer Retter"
+ },
+ {
+  "id": "E02-24",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Aufgaben hat der Innere Retter?",
+  "a": "Alle Maßnahmen dem Patienten ankündigen; Erstbeurteilung (kritische Blutung? sofort stoppen: abdrücken, Druckverband, Tourniquet; ansprechbar? Atmung? Aussehen?); bei bewusstlos/leblos Sofortrettung und Meldung an Einheitsführer; Patient ruhig und aufrecht sitzen lassen, Blick nach vorne; betreuen, beruhigen, befragen; Wärmeerhalt (Rettungsdecke, Sitzheizung, Warmluft); Sichern gegen Wegrollen (erweitert); Warnblinker; Gurt ablegen/durchtrennen; Einklemmungen erkunden (erst lösen, wenn Rettungsöffnung da); Glasmanagement unterstützen (Seitenscheiben absenken, dann zerstören); Patientenschutz; Airbags erkunden; Rettungsdatenblatt übergeben.",
+  "m": "ankündigen, beurteilen, betreuen, sichern",
+  "e": "Technische und medizinische Maßnahmen vor psychosozialer Betreuung.",
+  "src": "Innerer Retter, Fachinfo 3.2.5"
+ },
+ {
+  "id": "E02-25",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche vier Schritte hat der Innere Retter aus psychosozialer Sicht?",
+  "a": "Entscheiden (will und kann ich Innerer Retter sein, brauche ich danach eine Pause?), Vorstellen (Name und Funktion), Auftrag nennen („Ich bin jetzt für Sie da…“), Sicherheit geben (Maßnahmen erläutern, beruhigen, kontinuierlich betreuen, z. B. Decke als Schutz, „das Schneidgerät wird lauter“).",
+  "m": "Entscheiden – Vorstellen – Auftrag – Sicherheit (Anfangsbuchstaben E-V-A-S)",
+  "e": "Optimal hat der Innere Retter eine psychosoziale Ersthelfer-Ausbildung. Technische und medizinische Maßnahmen gehen vor psychosozialer Betreuung.",
+  "src": "Innerer Retter S. 5"
+ },
+ {
+  "id": "E02-26",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wie bereitet man den Arbeitsbereich vor und wie geht man mit auslaufenden Betriebsstoffen um?",
+  "a": "Arbeitsbereich: Splitter und Trümmerteile mit dem Stoßbesen beiseite oder unter das Fahrzeug kehren, Freiraum für Unterbau und Geräte (auch zum Schutz der Hydraulikleitungen) schaffen. Betriebsstoffe: geringe Menge vernachlässigen; große Menge zeitnah auffangen (Folienbeutel, Rettungsdecke aus Verbandkasten, Erdwall mit Stechschaufel oder Schlauchring mit Rettungsdecke als „Teich“). HLF 10: Mulde, Ölbindemittel, Stoßbesen, Absaugvorrichtung.",
+  "m": "Besen, Teich",
+  "e": "Mind. 2-facher Brandschutz bleibt sicherzustellen; bei Kontamination des Untergrunds ggf. Wasserwirtschaftsamt/Straßenbaulastträger einbinden.",
+  "src": "Fachinfo 3.2.6, 3.2.7, 4.2.3"
+ },
+ {
+  "id": "E02-27",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Was bedeutet „Ordnung des Raumes“ im Hilfeleistungseinsatz?",
+  "a": "Arbeitsbereich (ca. 5 m Radius um das Unfallfahrzeug, nur Einsatzkräfte der unmittelbaren Arbeiten), Absperrbereich (in ausreichendem Abstand, Bewegungsfläche, Geräteablagen, Schrottablage, Einsatzfahrzeuge). Ablagen: Geräteablage THL (Bereitstellungsplane), Geräteablage Rettungsdienst, Schrottablage (darf Rettung nicht behindern), Brandschutz.",
+  "m": "5 m Arbeitsbereich",
+  "e": "Die Geräteablage THL ist mit der Mindestbeladung eines TSF nicht möglich.",
+  "src": "Fachinfo 3.1.6"
+ },
+ {
+  "id": "E02-28",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Was stimmt der Einheitsführer des nachrückenden HLF 10 mit dem ersteintreffenden ab?",
+  "a": "Ordnung des Raumes/Fahrzeugaufstellung, vorgefundene Lage, Personen (Anzahl, Einklemmungen), besondere Gefahren (Ladung, gefährliche Stoffe), Verkehrsverhältnisse, Einsatzschwerpunkte/Prioritäten. Ergänzungen: Verkehrsabsicherung, Brandschutz auf 2-fach, Stabilisieren. Danach übernimmt der EF HLF 10 den Einsatzabschnitt „Technische Rettung“ (der Innere Retter wird ihm unterstellt), der EF TSF nimmt ggf. die Einsatzleitung Feuerwehr wahr.",
+  "m": "meldet sich beim Ersten",
+  "e": "Parallel kann die Mannschaft HLF 10 die Geräteablage THL aufbauen.",
+  "src": "Fachinfo 4.1"
+ },
+ {
+  "id": "E02-29",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Einsatzmittel liegen auf der Geräteablage THL?",
+  "a": "Hydraulische Rettungsgeräte (Schneidgerät, Spreizer), Schnellangriff + Feuerlöscher, Unterbaumaterial/Formholz/Unterlegkeile, Verkehrsunfallkasten, Verbandkasten/Notfallrucksack, Glasmanagement-Ausrüstung, Patientenschutz, Schwelleraufsatz, Rettungsbrett/Trage, Hebel-/Brechwerkzeug/Brechstange, Säbelsäge, Bolzenschneider, Wärmebildkamera, Werkzeugkasten.",
+  "m": "",
+  "e": "",
+  "src": "Fachinfo 4.2"
+ },
+ {
+  "id": "E02-30",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Was ist das HLF 10?",
+  "a": "Hilfeleistungs-Löschgruppenfahrzeug 10: Feuerlöschkreiselpumpe FPN 10-1000, Löschwasserbehälter mindestens 1000 l, Besatzung bis neun Einsatzkräfte, Beladung für eine Gruppe. Selbstständige taktische Einheit für Brandbekämpfung, Wasserförderung und technische Hilfeleistung mittleren Umfangs.",
+  "m": "FPN 10-1000, ≥ 1000 l, 1/8",
+  "e": "Das TSF hat Einsatzmittel für eine Gruppe, kann aber nur sechs Kräfte transportieren.",
+  "src": "Fachinfo 4, 3"
+ },
+ {
+  "id": "E02-31",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Glasarten gibt es im PKW, und wie geht man damit um?",
+  "a": "ESG (Einscheibensicherheitsglas): meist Seiten-/Heckscheiben und Schiebedächer, zerspringt schlagartig; im Arbeitsbereich vor Geräteeinsatz entfernen oder kontrolliert zerstören, wenn möglich vorher absenken, ggf. abkleben. VSG (Verbundsicherheitsglas) und Polycarbonatglas: meist Frontscheibe, teils Seiten/Heck; zerspringt nicht schlagartig (Folie), nur bei taktischer Notwendigkeit oder für Rettungsöffnungen durchtrennen, Schnitte minimieren (Glasstaub).",
+  "m": "ESG zerspringt, VSG hält",
+  "e": "",
+  "src": "Fachinfo 4.2.4"
+ },
+ {
+  "id": "E02-32",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Ausrüstung und PSA gelten für das Glasmanagement?",
+  "a": "Verkehrsunfallkasten (DIN 14800-13): Federkörner, Glastrenngerät, Säbelsäge, transparente Folie; dazu Hebel-/Brechwerkzeug mit Querschneide, 2 Stoßbesen. Schutz: Augenschutz, Gesichtsschutz zum Helm; bei VSG zusätzlich Halbmaske mindestens FFP2 und Gehörschutz; Kanten abdecken, Splitter unter das Fahrzeug kehren, Patientenschutz einsetzen.",
+  "m": "VSG: FFP2 + Gehörschutz",
+  "e": "Beim Trennen von Faserverbundwerkstoffen Halbmaske FFP3.",
+  "src": "Fachinfo 4.2.4, 6"
+ },
+ {
+  "id": "E02-33",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wie funktionieren hydraulische Rettungsgeräte, und aus welchen Teilen bestehen sie?",
+  "a": "Spreizer, Schneidgerät, ggf. Rettungszylinder und Hydraulik-Pumpenaggregat (bei schlauchgebundenen Geräten; bei Akku-Geräten ist die Pumpe integriert); Zubehör Schwelleraufsätze, Zugketten. Prinzipien: Hydrauliköl lässt sich nicht komprimieren; Kraft = Druck × Fläche. Maximale Arbeitsdrücke oft ca. 600–700 bar. Das Stellteil muss selbsttätig in Nullstellung zurückkehren (Totmannschaltung).",
+  "m": "Kraft = Druck × Fläche, Totmann",
+  "e": "Zugketten werden an den geöffneten Spreizerarmen befestigt, der Zug erfolgt durch Schließen der Arme. Teile der Geräte sind auch unter Wasser einsetzbar (Herstellerangaben).",
+  "src": "Fachinfo 4.2.5"
+ },
+ {
+  "id": "E02-34",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wofür dienen Spreizer, Schneidgerät und Rettungszylinder?",
+  "a": "Spreizer: Spreizen, Ziehen, Quetschen, Heben (Türen aufspreizen, Dächer hochdrücken). Schneidgerät: Trennen von Metallteilen, Säulen und Dachholmen. Rettungszylinder: Drücken und ggf. Ziehen (Vorderwagen abklappen, Lenksäule/Dach hochdrücken, Abstützen und Aussteifen).",
+  "m": "Spreizen – Schneiden – Drücken",
+  "e": "",
+  "src": "Fachinfo 4.2.5"
+ },
+ {
+  "id": "E02-35",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche weiteren Geräte kommen beim Verkehrsunfall zum Einsatz?",
+  "a": "Brechstange, Hebel-/Brechwerkzeug, Axt (Bauteile hebeln/zerstören, vorbereitende Maßnahmen); Bolzenschneider (kleine Bauteile wie Türfangband, Kabelstränge); Trennschleifmaschine und Säbelsäge (verschiedene Materialien; Säbelsäge für Säulen, Dächer, VSG/Polycarbonat).",
+  "m": "",
+  "e": "Siehe Ergänzungsmodul Trennschleifmaschine und Säbelsäge.",
+  "src": "Fachinfo 4.2.5"
+ },
+ {
+  "id": "E02-36",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Rettungsöffnungen und Beseitigungen von Einklemmungen gibt es?",
+  "a": "Rettungsöffnungen: Tür entfernen, Große Seitenöffnung, Dach hochdrücken (bzw. entfernen). Einklemmung beseitigen: Vorderwagen drücken, Pedal ziehen. Die Entscheidung für eine Rettungsöffnung trifft die Feuerwehr gemeinsam mit dem Rettungsdienst; sie wird als Befehl an die Mannschaft gegeben.",
+  "m": "Tür, Seite, Dach / Vorderwagen, Pedal",
+  "e": "",
+  "src": "Fachinfo 4.2.6, 4.1.1"
+ },
+ {
+  "id": "E02-37",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wie wird der Patient mit dem Rettungsbrett gerettet?",
+  "a": "Das Rettungsbrett ist eine flache Trage mit Griffmulden (Holz/Kunststoff, meist schwimmfähig). Vorgehen bestimmt der Rettungsdienst. Geöffnete Tür: Brett seitlich unter das Gesäß schieben, Patient achsengerecht ziehen, Becken mitführen. Große Seitenöffnung/Dritte Tür und Dachentfernung: Rückenlehne weit zurück, Brett von Kopf nach Fuß hinter den Patienten stellen oder schieben, achsengerecht ziehen.",
+  "m": "achsengerecht",
+  "e": "",
+  "src": "Fachinfo 4.2.7"
+ },
+ {
+  "id": "E02-38",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Wie arbeitet man mit dem Rettungsdienst zusammen?",
+  "a": "Rettungsdienst (RTW, Notarzt, ELRD) über Anzahl der Verletzten/Eingeklemmten und aktuellen Zustand informieren. Nach der Beurteilung klären: Sofort- oder schnelle Rettung, bei schneller Rettung klare Zeitabsprache in Minuten, gemeinsame Beurteilung möglicher Rettungsöffnungen und Entschluss. Grundsätze der Zusammenarbeit: Verständnis und Respekt, Kommunikation, Sicherheit an erster Stelle.",
+  "m": "Modus, Minuten, Öffnung",
+  "e": "",
+  "src": "Fachinfo 5.1"
+ },
+ {
+  "id": "E02-39",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Was gilt in der Zusammenarbeit mit Polizei, Abschleppdienst, THW und Straßenbaulastträger?",
+  "a": "Polizei: Absprachen zu Verkehrsmaßnahmen, Absperrung, Unfallaufnahme, Presse; Sofortmaßnahmen brauchen keine Rücksprache; wenn möglich spurenschonend arbeiten; Abschleppunternehmen werden durch die Polizei (Polizeiauftrag) oder den Unfallbeteiligten verständigt. Abschlepper: Bergung/Abtransport, Übergabe mit Protokoll sinnvoll, nicht verpflichtend (z. B. Temperaturmessprotokoll Li-Ionen-Akkus). THW: Fachberater THW berät den Einsatzleiter, arbeitet auf Weisung der Einsatzleitung. Straßenbaulastträger: nach Ende zügig und sicher übergeben, anfordern über ILS oder Polizei.",
+  "m": "Polizei Spuren, Abschlepper Protokoll",
+  "e": "PSNV-Ansprechpartner können über die ILS angefordert werden.",
+  "src": "Fachinfo 5.2–5.6"
+ },
+ {
+  "id": "E02-40",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Einsatzstellenhygiene gilt bei Verkehrsunfällen?",
+  "a": "Während des Einsatzes: Feuerwehrschutzhandschuhe für die Brandbekämpfung auf der Anfahrt ablegen; Infektionsschutzhandschuhe unter den Feuerwehrschutzhandschuhen; zur Erstversorgung die Schutzhandschuhe ablegen; beim Sägen von VSG FFP2, Augen-, Gesichts- und Gehörschutz; Faserverbundwerkstoffe FFP3. Danach an der Einsatzstelle: PSA auf Kontamination prüfen, kontaminierte PSA ablegen, Ersatzbekleidung, PSA luftdicht im Foliensack, nicht im Mannschaftsraum transportieren. Am Feuerwehrhaus: PSA nach Herstellerangaben reinigen, ggf. duschen, ggf. Exposition dokumentieren (ZED der DGUV).",
+  "m": "Kontamination: ablegen, verpacken, reinigen",
+  "e": "Kontaminationsgefahr: Körperflüssigkeiten, Glasstaub, Fasern von Fahrzeugbauteilen.",
+  "src": "Fachinfo 6"
+ },
+ {
+  "id": "E02-41",
+  "mod": "Ergänzungsmodul 02 · Verkehrsunfall PKW",
+  "q": "Welche Rechtsgrundlagen sind im Modul genannt (BayFwG Art. 1, 4, 23, 24, 25, 28)?",
+  "a": "Art. 1: Gemeinden sorgen als Pflichtaufgabe für ausreichende technische Hilfe bei Unglücksfällen/Notständen im öffentlichen Interesse. Art. 4: Aufgaben der Feuerwehren; Absichern/Abräumen/Säubern nur soweit zur Schadensbekämpfung nötig. Art. 23: Einsatzleiter kann Personen bis zu drei Tage heranziehen; Sachen entfernen, Grundstücke betreten; Fahrzeuge/Löschwasser zur Verfügung stellen lassen. Art. 24: Platzverweisung, wenn die Polizei nicht zur Verfügung steht. Art. 25: Verhältnismäßigkeit. Art. 28: Kostenersatz bei Halterhaftung, nicht für Einsätze zur Rettung von Mensch und Tier.",
+  "m": "Art. 1, 4, 23, 24, 25, 28",
+  "e": "Unglücksfall = unvermittelt eintretendes Ereignis mit nicht unerheblichem Schaden; Notstand = Allgemeinheit bedroht.",
+  "src": "Fachinfo Anhang"
+ }
+]

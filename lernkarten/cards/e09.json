@@ -1,0 +1,254 @@
+[
+ {
+  "id": "E09-01",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Warum braucht die Feuerwehr gedruckte Karten, und welche Karte ist Standard?",
+  "a": "Für Einsatzstellen im Gelände ohne Straßennamen/Hausnummern, bei überörtlicher Hilfe, bei Zusammenarbeit mit Luftbeobachtern, Bundeswehr, THW, Forst und wenn digitale Infrastruktur ausfällt (Stromausfall). Standard ist die topographische Karte 1:50 000 mit UTM-Gitter (TK50, Serie M 745, zivil-militärische Ausgabe). Bezug über die Staatliche Feuerwehrschule Würzburg (Feuerwehr-Lernbar-Shop) oder als Druckdatei/PDF im BayernAtlas.",
+  "m": "TK50 mit UTM-Gitter",
+  "e": "Begriffe „Kartenblätter“ und „Rahmenblätter“ sind gleichbedeutend.",
+  "src": "Fachinfo 03-040 Kap. 1"
+ },
+ {
+  "id": "E09-02",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Was ist eine Karte, und wie legt man sie an der Einsatzstelle?",
+  "a": "Ein verkleinertes, verebnetes, durch Kartenzeichen erläutertes, maßstabsgerechtes Abbild eines Teils der Erdoberfläche. Norden ist immer oben. An der Einsatzstelle wird die Karte eingenordet: so ablegen, dass Himmelsrichtungen von Wirklichkeit und Karte weitgehend übereinstimmen.",
+  "m": "Norden oben, einnorden",
+  "e": "",
+  "src": "Fachinfo Kap. 2"
+ },
+ {
+  "id": "E09-03",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Wie lauten Maßstab und Umrechnung der TK50?",
+  "a": "1 : 50 000: 2 cm auf der Karte = 1 km in der Natur (1 cm = 0,5 km). Beispiele: 8,4 cm = 4,2 km, 12,8 cm = 6,4 km, 15,2 cm = 7,6 km. Strecken in cm mit dem Lineal oder Planzeiger messen und in km umrechnen.",
+  "m": "2 cm = 1 km",
+  "e": "",
+  "src": "Fachinfo 5.3, Arbeitsbogen"
+ },
+ {
+  "id": "E09-04",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Wie ist das Gradnetz der Erde aufgebaut?",
+  "a": "Längengrade (Meridiane) laufen als Halbkreise von Pol zu Pol (360), Breitengrade sind parallele Vollkreise (180). Nullmeridian: Greenwich, Zählung 180° ost und 180° west. Breitengrad 0 ist der Äquator (90° nördlich und 90° südlich). Grundlage für das UTM-Gitter (Universales Transversales Mercator-Gitter).",
+  "m": "360 Längen, 180 Breiten",
+  "e": "",
+  "src": "Fachinfo Kap. 3"
+ },
+ {
+  "id": "E09-05",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Welches Referenzsystem gilt?",
+  "a": "ETRS89, entspricht WGS84. Seit 2019 ist ETRS89 mit UTM das amtliche Bezugs- und Abbildungssystem, löste das Gauß-Krüger-System ab. Gauß-Krüger-Koordinaten werden nicht mehr angegeben.",
+  "m": "ETRS89 ≈ WGS84, kein Gauß-Krüger mehr",
+  "e": "",
+  "src": "Fachinfo Kap. 4"
+ },
+ {
+  "id": "E09-06",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Wie ist eine UTMREF-Koordinate aufgebaut? Beispiel 32U NA 648 215.",
+  "a": "Zonenfeld (32U) – 100-km-Quadrat (NA) – Ostwert und Nordwert (648 215). Es wird immer zuerst der Ostwert (waagerecht), dann der Nordwert (senkrecht) angegeben. Das Beispiel ist der EU-Mittelpunkt bei Gadheim.",
+  "m": "Ran an den Baum, rauf auf den Baum",
+  "e": "Merksatz: → Ran an den Baum (Ost), ↑ Rauf auf den Baum (Nord).",
+  "src": "Fachinfo Kap. 5"
+ },
+ {
+  "id": "E09-07",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Welche Genauigkeit haben 4-, 6-, 8- und 10-stellige UTMREF-Koordinaten?",
+  "a": "4-stellig: 1 km; 6-stellig: 100 m (Regelfall im Feuerwehreinsatz); 8-stellig: 10 m; 10-stellig: 1 m. Die Stellenzahl ist immer gerade, es gibt keine 3-, 5-, 7- oder 9-stelligen UTMREF-Koordinaten.",
+  "m": "6-stellig = 100 m, immer gerade",
+  "e": "",
+  "src": "Fachinfo Kap. 5, 6.1.1.1"
+ },
+ {
+  "id": "E09-08",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Was sind Zone, Band und Zonenfeld?",
+  "a": "Die Erde (zwischen 84° N und 80° S) ist in 60 Zonen zu je 6 Längengraden geteilt (Meridianstreifen, nummeriert 1–60 ab 180° West) und in 20 Bänder zu je 8 Breitengraden (nur das nördlichste hat 12), Bänder mit Buchstaben bezeichnet. Zone + Band = Zonenfeld. Deutschland liegt zum größten Teil in 32U; Teile Bayerns in 32T, 33T und 33U.",
+  "m": "60 Zonen à 6°, 20 Bänder à 8°",
+  "e": "Es wird erst die Zone (Ost), dann das Band (Nord) angegeben.",
+  "src": "Fachinfo 5.1"
+ },
+ {
+  "id": "E09-09",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Was sind 100-km-Quadrate und 1-km-Quadrate?",
+  "a": "Zonenfelder sind in 100-km-Quadrate unterteilt, mit einem Buchstabenpaar (z. B. NA) benannt; an den Zonenfeldrändern entstehen unvollständige Quadrate. Auf der TK50 ist die Fläche in 1-km-Quadrate geteilt. Die jeweils ersten beiden Stellen von Ost- und Nordwert (4-stellige UTMREF) beschreiben das 1-km-Quadrat.",
+  "m": "100 km: Buchstaben, 1 km: Gitterzahlen",
+  "e": "",
+  "src": "Fachinfo 5.2, 5.3"
+ },
+ {
+  "id": "E09-10",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Wie liest man mit dem Planzeiger eine Koordinate ab?",
+  "a": "Planzeiger (Taschenkarte, transparent, 1:50 000, Skalen 0–9 an den Kanten) flächendeckend auf das 1-km-Quadrat legen und die Zehntel für Ost und Nord ablesen. 1. Zonenfeld und 2. 100-km-Quadrat im Legendenfeld am unteren Kartenrand, 3. Ostwert (zwei Stellen am Kartenrand + Zehntel), 4. Nordwert. Beispiel: 32U NA 64 8 21 5 = 32U NA 648 215. Der Planzeiger kann auch Strecken messen (Lineal 0–5 km, 1 km = 2 cm).",
+  "m": "Ost vor Nord, Planzeiger flach aufs Quadrat",
+  "e": "Zum bloßen Schätzen ist ein Planzeiger nicht zwingend nötig; die Staatlichen Feuerwehrschulen stellen die Taschenkarte kostenlos bereit.",
+  "src": "Fachinfo 5.4, Planzeiger"
+ },
+ {
+  "id": "E09-11",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Wie spricht man UTMREF-Koordinaten über Funk?",
+  "a": "Wenn Zonenfeld und 100-km-Quadrat klar sind (gleiches Kartenblatt), wird darauf verzichtet. 32U NA 648 215 wird gesprochen: „vierundsechzig acht, einundzwanzig fünf“ (zuerst Ost, dann Nord).",
+  "m": "Ost, dann Nord, ohne 32U NA",
+  "e": "",
+  "src": "Fachinfo 6.1.1.1"
+ },
+ {
+  "id": "E09-12",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Wie wandelt man UTMREF in UTM um?",
+  "a": "Eine Stelle vor den Ostwert ergänzen (hochgestellte Zahl bei den Zehnerangaben am Kartenrand), zwei Stellen vor den Nordwert ergänzen, Buchstabenpaar des 100-km-Quadrats streichen. Schema: 32U NA 648 215 − NA, +5, +55 = 32U 5648 55215 (bei 10-stelliger UTMREF 32U NA 64846 21576: 32U 564846 5521576). UTM ist europaweit das Format der Vermessungsbehörden.",
+  "m": "+1 Stelle Ost, +2 Stellen Nord, Buchstaben weg",
+  "e": "Die Umrechnung macht man praktisch mit der OKU-App.",
+  "src": "Fachinfo 6.1.1.2"
+ },
+ {
+  "id": "E09-13",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Welche weiteren Koordinatenformate gibt es?",
+  "a": "UTMREF/MGRS (Feuerwehr mit gedruckter TK50); UTM (Vermessung); geographische „GPS“-Koordinaten als Dezimalgrad (N 49.8431 E 9.9019) oder Grad/Minuten/Sekunden (49°50'35\"N 09°54'07\"E), dabei zuerst Nord (Lat), dann Ost (Lon); what3words (3 m × 3 m Quadrate mit drei Wörtern, teils für Lotsenpunkte).",
+  "m": "UTMREF: Ost vor Nord, GPS: Nord vor Ost",
+  "e": "",
+  "src": "Fachinfo 6.1"
+ },
+ {
+  "id": "E09-14",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Was ist die OKU-App?",
+  "a": "Offline Koordinaten Umrechner der Staatlichen Feuerwehrschulen (oku.sfs-bayern.de): browserbasiert, für alle Betriebssysteme, rechnet zwischen UTMREF, UTM und GPS-Formaten um, funktioniert nach Installation (Android/Chrome, iOS/Safari, Windows/Chrome oder Edge) auch ohne Internet. Funktion „Aktueller Standort“ gibt die Koordinaten des Standorts aus. Bei Problemen die Standortfreigabe des Browsers prüfen.",
+  "m": "offline umrechnen",
+  "e": "",
+  "src": "Fachinfo 6.2, OKU-Anleitung"
+ },
+ {
+  "id": "E09-15",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Wie bestimmt man den eigenen Standort mit dem Digitalfunkgerät und sendet ihn an die ILS?",
+  "a": "Motorola: „Menü“ auswählen, Taste 3 lange drücken. Sepura: Taste unten, Taste rechts bis „GPS“, „Auswähl“ 2× drücken. Senden herstellerunabhängig: #-Taste lange drücken bis Piepton bzw. „Pos. gesendet“ (Sepura alternativ: Smart Menü, „Position senden“). Vorher die Leitstelle informieren, sonst werden Positionsdaten in der Regel nicht beachtet. Voraussetzung: GPS-Symbol im Display, sonst keine Bestimmung möglich.",
+  "m": "Motorola: Menü + 3, senden: #",
+  "e": "Die #-Taste kann je nach Programmierung anders belegt sein.",
+  "src": "Fachinfo 6.3.1, Instruktion Koordinatenübermittlung"
+ },
+ {
+  "id": "E09-16",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Wofür nutzt man den BayernAtlas?",
+  "a": "Kostenloser Kartenviewer der Bayerischen Vermessungsverwaltung (atlas.bayern.de) für Übungsplanung, Einsatzvorbereitung und Einsatz (Flächenlagen, Vermisstensuche, Wasserförderung). Werkzeug „Zeichnen und Messen“ (Polygone, Kreise, Beschriftungen, Entfernungen, Höhendifferenzen, Flächen), „Teilen“ per QR-Code oder Link, Luftbilder, 3D, Rettungstreffpunkte, Forstwege, Kilometrierung, Naturgefahren/Hochwasserebenen, Offline-Speichern im Browser. BayernAtlas-plus und GeodatenOnline kostenfrei über den Kommandanten beim Amt für Digitalisierung, Breitband und Vermessung beantragbar.",
+  "m": "Messen, Zeichnen, Teilen",
+  "e": "",
+  "src": "Fachinfo 7.1"
+ },
+ {
+  "id": "E09-17",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Welche weiteren Kartendienste gibt es?",
+  "a": "BayernInfo (Verkehrslage, Baustellen, Sperrungen, Kameras); Infrastrukturregister der DB Netze (Gleisanlagen; die ILS hat „Zuwegekarten“ der DB); LfU-Hochwassergefahren- und -risikokarten; WSV-Kartendienste und ELWIS (Wasserstraßen, Schleusen, Kilometrierung); BKG-Kartendienst mit Hochwasseratlas, Hitzeatlas und Waldbrandatlas (Zugang auf Antrag).",
+  "m": "Straße, Schiene, Wasser, Bund",
+  "e": "",
+  "src": "Fachinfo 7.2–7.5"
+ },
+ {
+  "id": "E09-18",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Was bedeuten HQhäufig, HQ100 und HQextrem?",
+  "a": "HQhäufig: häufiges Hochwasser (etwa 10-jährig); HQ100: 100-jährliches Hochwasser; HQextrem: Extremhochwasser (etwa 1000-jährig, HQ1000). Weitere Kürzel: BB Beiblatt, ETW Eintrittswahrscheinlichkeiten, WT Wassertiefen, RK Hochwasserrisikokarte.",
+  "m": "10 – 100 – 1000",
+  "e": "",
+  "src": "Fachinfo 7.4.1"
+ },
+ {
+  "id": "E09-19",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Wie läuft eine Orientierungsfahrt ab?",
+  "a": "Eine taktische Einheit bekommt den Auftrag, Koordinaten mit der Karte anzufahren. Am Ziel liefert ein QR-Code den Arbeitsauftrag (Lage mit Bild und Text), dazu wird eine Eintreff-/Lagemeldung per Funk an die Führungsstelle im Feuerwehrhaus gegeben (MELDEN-Schema), je nach Szenario auch eine Mannschaftsübung. Szenarien gibt es für Einsteiger (E) und Fortgeschrittene (F), dazu I-Szenarien (z. B. Leblose Person, PKW-Brand an Bahnlinie). Sondergruppe im Digitalfunk mit der ILS abklären.",
+  "m": "Koordinate anfahren, QR-Code, Lagemeldung",
+  "e": "",
+  "src": "Übungsvorschlag Orientierungsfahrt"
+ },
+ {
+  "id": "E09-20",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Wie ist das MELDEN-Schema bei der Lagemeldung?",
+  "a": "Meldender („Hier Florian …“), Einsatzort, Lageschilderung, Durchgeführte Maßnahmen, Eingesetzte Einheiten, Nachforderung, abgeschlossen mit „… Kommen.“",
+  "m": "MELDEN",
+  "e": "Das Schema ist in den Szenarienblättern als „MELDEN-Schema“ genannt, die Aufzählung folgt der Reihenfolge dort.",
+  "src": "Szenarien Orientierungsfahrt"
+ },
+ {
+  "id": "E09-21",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Szenario: Mehrere Strommasten sind umgeknickt. Welche Abstände gelten?",
+  "a": "Einsatzstelle großräumig absperren. Mindestabstand zu am Boden liegenden Stromleitungen (Erdkontakt) mindestens 20 m, Gefahrenbereich mindestens 50 m, Absperrbereich mindestens 100 m. Nachforderung: Polizei und Energieversorger.",
+  "m": "20 – 50 – 100 m",
+  "e": "",
+  "src": "Szenario E04"
+ },
+ {
+  "id": "E09-22",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Was ist die GAMS-Regel (Szenarien Brücke eingestürzt, Windrad umgestürzt)?",
+  "a": "G = Gefahr erkennen, A = Absperren (Trümmerschatten beachten), M = Menschenrettung (Unglücksstelle mit Wärmebildkamera nach Verletzten absuchen, Anwesende befragen, ggf. Drehleiter), S = Spezialkräfte nachfordern (Polizei, Fachberater THW, ggf. Energieversorger).",
+  "m": "GAMS",
+  "e": "Beim Windrad: Kennzeichnung der Windenergieanlage am Turmfuß ablesen (ggf. Fernglas) für eindeutige Kommunikation mit der ILS.",
+  "src": "Szenarien F07, F02"
+ },
+ {
+  "id": "E09-23",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Szenario Kleinflugzeug, Hubschrauberlandeplatz und Forstarbeiter: Was sind die Kernpunkte?",
+  "a": "Kleinflugzeug abgestürzt: großräumig absperren, Brandschutz sicherstellen, auf das integrierte Rettungssystem des Flugzeugs achten, falls nicht ausgelöst. Hubschrauberlandeplatz: Wiese vorbereiten, Beleuchtung aufbauen (Landung in 15 Minuten, Dämmerung). Forstarbeiter: Rettungsdienst zum Rettungstreffpunkt lotsen, Lotse schicken, Erste Hilfe, Patient zum Übergabepunkt tragen; nächsten Rettungstreffpunkt im BayernAtlas oder in der App „Hilfe im Wald“ finden.",
+  "m": "Flugzeug: Rettungssystem, Wald: Rettungstreffpunkt",
+  "e": "",
+  "src": "Szenarien E06, E10, E03"
+ },
+ {
+  "id": "E09-24",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Szenarien PKW-Brand, Mähdrescher, Bus und LKW: Was ist jeweils zu tun?",
+  "a": "PKW-Brand an Bahnlinie: Löschangriff, Fahrer erkunden und Erste Hilfe, Bahn informieren (ggf. Sperrung). PKW-Brand an Steigung: Löschangriff, Fahrzeug gegen Wegrollen sichern. Mähdrescher: Löschangriff, Fahrer versorgen, Löschwasser, Traktoren mit Grubber, Rettungswagen nachfordern. Bus und LKW: ABS-Regel, Fahrer erkunden, Erste Hilfe, nach weiteren Insassen/Bauarbeitern fragen (auch unter dem LKW), auslaufende Betriebsstoffe auffangen.",
+  "m": "ABS, Wegrollen sichern, Fahrer suchen",
+  "e": "",
+  "src": "Szenarien I01, F03, E05, F04, E09"
+ },
+ {
+  "id": "E09-25",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Szenarien Dach, Baukran, Radlader, Pkw in Gewässer, Baum und Brückenstatus: Was ist jeweils zu tun?",
+  "a": "Abgedecktes Dach: Einsatzstelle absperren, Eigentümer und Polizei nachfordern. Baukran: absperren, Erste Hilfe beim Bauherrn, Rettungsdienst, Fachberater THW, Polizei, Energieversorger. Radlader: sichern, Menschenrettung, nach weiteren Beteiligten fragen (Person unter dem Radlader?). Pkw in Gewässer: Menschenrettung, Fahrzeug sichern, mit WBK absuchen, Betriebsstoffe auffangen, ggf. Ölsperre. Baum auf Fahrbahn: Absicherung, ggf. Menschenrettung, Baum zertrennen (Säbelsäge/Bügelsäge beim Entasten). Brücke bei Hochwasser: Sperrung, Bagger für Treibgut vorbereiten.",
+  "m": "absperren, retten, nachfordern",
+  "e": "",
+  "src": "Szenarien E07, E08, F06, F05, E02, E01"
+ },
+ {
+  "id": "E09-26",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Wie erweitert man den Hydrantenplan?",
+  "a": "Mit farbigen Klebepunkten (Zahl = Fassungsvermögen in m³) werden Pools und (Regen-)Wasserzisternen/-behälter auf einem laminierten Hydrantenplan (vom Wasserversorger/Wasserwart) ergänzt, als „Gemeinschaftsprojekt“ der Feuerwehr, auch mit Luftbild aus dem BayernAtlas. Hilfreich bei hohem Wasserbedarf oder Ausfall der Wasserversorgung (z. B. mehrtägiger Stromausfall). Entfällt ein Pool, wird der Punkt entfernt. Begehungen prüfen Lage und Zugänglichkeit der Hydranten.",
+  "m": "Klebepunkt = m³",
+  "e": "",
+  "src": "Übungsvorschlag Hydrantenplan, Winterschulung"
+ },
+ {
+  "id": "E09-27",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Was gehört in die empfohlene Mindestausstattung Kartenkunde?",
+  "a": "Notwendige Karte(n) (TK50), Taschenkarte Planzeiger, Lineal (ggf. Geodreieck), Bleistift/Radiergummi/Spitzer, farbige Stifte (permanent) und Textmarker, Schreibzeug, farbige Klebepunkte und Haftnotizen, Magnete/Pinnnadeln, Klebestreifen, Reinigungsmittel für Whiteboard/Folien (z. B. Spiritus), ggf. Fernglas.",
+  "m": "Karte, Planzeiger, Lineal, Stifte",
+  "e": "",
+  "src": "Checkliste Mindestausstattung"
+ },
+ {
+  "id": "E09-28",
+  "mod": "Ergänzungsmodul 09 · Kartenkunde und Geodaten",
+  "q": "Was ist bei der Wasserförderung auf der Karte zu beachten (Arbeitsbogen)?",
+  "a": "Lösung des Arbeitsbogens: Pendelverkehr mit Einbahnstraßenregelung, damit die Wasserversorgung stets sichergestellt ist. Bereitstellungsraum: z. B. auf der Staatsstraße (eine Fahrspur). Beispielrechnung: 2600 m Strecke auf befestigten Straßen = 130 B-Druckschläuche; bei geschlossener Schaltreihe, 10 bar, 1,5 bar Eingang, 1000 l/min 9 Pumpen (7 zur Förderung, 2 Reserve, je 3 Pumpen eine Reserve).",
+  "m": "20 m pro B-Schlauch, 3 : 1 Reserve",
+  "e": "",
+  "src": "Arbeitsbogen Lösungen"
+ }
+]

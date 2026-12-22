@@ -1,0 +1,155 @@
+[
+ {
+  "id": "E03-01",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Wofür dienen Trennschleifmaschine und Säbelsäge?",
+  "a": "Trennschleifmaschine: Trennen von Metall und Gestein (z. B. Leitplanke, Laternenmast entfernen). Säbelsäge: Trennen von Holz, Metall und Kunststoff (z. B. Äste, Zaunpfähle, Fahrzeugfrontscheiben).",
+  "m": "Trenn = Metall/Stein, Säbel = Holz/Metall/Kunststoff",
+  "e": "Beide besitzen für jeden Werkstoff unterschiedliche Trennscheiben bzw. Sägeblätter (Metall, Stein, Holz, Kunststoff, Universal).",
+  "src": "Ergänzungsmodul 03"
+ },
+ {
+  "id": "E03-02",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Ab welchem Alter dürfen Trennschleifmaschine und Säbelsäge ausgebildet werden?",
+  "a": "Die Unterlagen weisen die Ausbildung teils „ab 16 Jahren“ (Theorie/Mediensammlung), teils „ab 18 Jahren“ (praktische Bedienung) aus. Praktisches Arbeiten mit dem Gerät: ab 18.",
+  "m": "Praxis ab 18",
+  "e": "Welche Altersgrenze für dich praktisch gilt, bitte beim Ausbilder bestätigen lassen.",
+  "src": "Instruktionsblätter, Fachinfo"
+ },
+ {
+  "id": "E03-03",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Welche Antriebsarten gibt es?",
+  "a": "Elektrisch (Netzanschluss oder Akku) bei beiden Geräten; Verbrennungsmotor nur bei der Trennschleifmaschine.",
+  "m": "Verbrenner nur Trennschleifer",
+  "e": "",
+  "src": "Fachinfo"
+ },
+ {
+  "id": "E03-04",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Welche erweiterte PSA braucht man beim Trennen?",
+  "a": "Geeigneter Augenschutz (Schutzbrille), Gesichtsschutz zum Feuerwehrhelm, Gehörschutz, ggf. Halbmaske mindestens FFP2. Einsatzkräfte und Patienten vor Materialstaub, Splittern und Funkenflug schützen.",
+  "m": "Auge, Gesicht, Gehör, FFP2",
+  "e": "Beim Sägen von Verbundsicherheitsglas immer mindestens FFP2.",
+  "src": "Fachinfo"
+ },
+ {
+  "id": "E03-05",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Welche Besonderheiten haben Trennscheiben?",
+  "a": "Kunstharzgebundene Trennscheiben sind jeweils für das angegebene Material (Metall, Gestein) geeignet und haben ein Verfallsdatum (Angabe auf der Scheibe). Scheiben mit metallischem Grundträger (z. B. Diamantscheiben) sind für nahezu alle Materialien geeignet und haben kein Verfallsdatum.",
+  "m": "Kunstharz: Verfallsdatum, Diamant: universal",
+  "e": "",
+  "src": "Fachinfo"
+ },
+ {
+  "id": "E03-06",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Wie tief darf die Trennschleifmaschine schneiden?",
+  "a": "Die Schnitttiefe beträgt maximal 1/3 des Trennscheibenradius.",
+  "m": "1/3 vom Radius",
+  "e": "Bei der Säbelsäge muss die Sägeblattlänge für die Schnitttiefe ausreichen.",
+  "src": "Fachinfo, Instruktion"
+ },
+ {
+  "id": "E03-07",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Welche allgemeinen Einsatzgrundsätze gelten für beide Geräte?",
+  "a": "Erweiterte PSA tragen; vor Gebrauch Scheibe/Blatt auf Schäden prüfen; Trennscheiben müssen für die Umfangsgeschwindigkeit zugelassen sein und ggf. Drehrichtung beachten; Handschutz nicht entfernen; ggf. Brandschutz sicherstellen; nur im festen Stand mit beiden Händen führen; nicht über Schulterhöhe einsetzen; erst Betriebsdrehzahl erreichen, dann ansetzen; verformte Teile können unter Spannung stehen und wegschnellen; nicht im Ex-Bereich einsetzen.",
+  "m": "fester Stand, beide Hände, nicht über Schulter",
+  "e": "",
+  "src": "Fachinfo"
+ },
+ {
+  "id": "E03-08",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Wie wird ein elektrisches Gerät mit Strom versorgt?",
+  "a": "Grundsätzlich am Stromerzeuger der Feuerwehr anschließen. Im Ausnahmefall andere Stromquelle nur mit Personenschutzschalter. Maximal zulässige Leitungslänge 100 m. Zur Stromversorgung ggf. Leitungsroller, Stromerzeuger, Personenschutzschalter.",
+  "m": "Stromerzeuger, sonst PRCD, 100 m",
+  "e": "Auf den Zustand von Elektrokabel und Stecker achten.",
+  "src": "Fachinfo, Instruktionen"
+ },
+ {
+  "id": "E03-09",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Was ist beim Wechsel von Trennscheibe oder Sägeblatt zu tun?",
+  "a": "Gerät ausschalten/abstellen und Netzstecker ziehen oder Akku entnehmen. Trennscheibe: Zulassung für die Umfangsgeschwindigkeit prüfen, Feststellvorrichtung betätigen oder Antriebswelle mit Dorn festsetzen, zentrisch aufsetzen, mit Spannmutter und Spezialschlüssel klemmen, ggf. Drehrichtung beachten. Sägeblatt: Spannvorrichtung betätigen, neues Blatt klemmen und sichern.",
+  "m": "erst stromlos",
+  "e": "",
+  "src": "Instruktionsblätter"
+ },
+ {
+  "id": "E03-10",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Wie startet man die Trennschleifmaschine mit Verbrennungsmotor?",
+  "a": "Auf dem Boden abstellen, Benzinhahn öffnen, Zündung einschalten, Kaltstarteinrichtung (Choke) betätigen, Gashebel in Startposition, Fuß in den Handgriff stellen und oberen Handgriff fassen, am Starterseil ziehen, warmlaufen lassen und Choke zurücknehmen.",
+  "m": "Hahn, Zündung, Choke, Gas, Fuß, Seil",
+  "e": "Danach: Benzinhahn schließen, nach dem Abkühlen ggf. betanken.",
+  "src": "Instruktion Trennschleifmaschine"
+ },
+ {
+  "id": "E03-11",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Was wird vor dem Einsatz der Trennschleifmaschine kontrolliert?",
+  "a": "Montierte Trennscheibe ohne Beschädigung, passend zum Werkstoff (entfällt bei Diamantscheiben), geplante Schnitttiefe maximal 1/3 des Radius, zentriert und mit Spannmutter festgezogen; außerdem Brandschutz sicherstellen (Feuerlöscher oder Kleinlöschgerät wie Kübelspritze).",
+  "m": "Scheibe, Werkstoff, 1/3, zentriert, Brandschutz",
+  "e": "",
+  "src": "Instruktion Trennschleifmaschine"
+ },
+ {
+  "id": "E03-12",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Wie arbeitet man mit der Trennschleifmaschine (Einsatz)?",
+  "a": "Übungsmaterial sicher einspannen, Trennscheibe mit voller Drehzahl am Werkstück ansetzen, leichtes Bewegen in Trennrichtung beugt Festklemmen vor, Trennscheibe nicht im Schnitt verkanten, Richtung des Funkenflugs beachten.",
+  "m": "volle Drehzahl, nicht verkanten, Funken",
+  "e": "",
+  "src": "Instruktion Trennschleifmaschine"
+ },
+ {
+  "id": "E03-13",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Was wird vor dem Einsatz der Säbelsäge am Sägeblatt kontrolliert?",
+  "a": "Ohne Beschädigung, passend zum Werkstoff (entfällt bei Universalblättern), Länge passend zur geplanten Schnitttiefe, fest in der Vorrichtung eingespannt.",
+  "m": "heil, passend, lang genug, fest",
+  "e": "",
+  "src": "Instruktion Säbelsäge"
+ },
+ {
+  "id": "E03-14",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Wie arbeitet man mit der Säbelsäge (Einsatz)?",
+  "a": "Übungsmaterial sicher einspannen, erst Betriebsdrehzahl erreichen, dann Sägeblatt ansetzen, Anschlagfläche möglichst am Werkstück anlegen, Sägeblatt nicht im Schnitt verkanten, ggf. Pendelhub einstellen.",
+  "m": "Drehzahl, Anschlag anlegen, nicht verkanten",
+  "e": "Personaleinsatz bei beiden Geräten: zwei Feuerwehrdienstleistende.",
+  "src": "Instruktion Säbelsäge"
+ },
+ {
+  "id": "E03-15",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Übung „Baum auf Fahrbahn“: Wie geht man vor?",
+  "a": "Lage: dünner Baum (Stamm ca. 15–20 cm) quer über der Fahrbahn; Kettensäge ist auf dem Fahrzeug, aber niemand ist geschult, also darf sie nicht eingesetzt werden. Säbelsäge mit Holz- oder Universalblatt; Blattlänge zur Schnitttiefe prüfen; Entasten und Zersägen; Stamm ggf. drehen, wenn das Blatt kürzer als der Durchmesser ist. Danach Blätter wechseln, Akku laden, Sichtprüfung, verlasten.",
+  "m": "Kettensäge nur mit Schulung",
+  "e": "",
+  "src": "Übungsvorschlag Baum auf Fahrbahn"
+ },
+ {
+  "id": "E03-16",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Übung „Frontscheibe sägen“: Wie geht man vor?",
+  "a": "Lage: Zur Rettung muss das Dach entfernt werden, A-Säulen und Frontscheibe werden durchtrennt. Metall- oder Universalblatt, ausreichende Länge. Der Übungsleiter markiert den Schnittbereich an den A-Säulen. In einem Schnitt werden beide A-Säulen und die Frontscheibe (Verbundsicherheitsglas) gesägt. Dabei entstehen feine Stäube: Einsatzkräfte und Patienten schützen, mindestens FFP2.",
+  "m": "ein Schnitt durch A-Säulen und VSG, FFP2",
+  "e": "",
+  "src": "Übungsvorschlag Frontscheibe sägen"
+ },
+ {
+  "id": "E03-17",
+  "mod": "Ergänzungsmodul 03 · Trennschleifmaschine, Säbelsäge",
+  "q": "Was ist nach dem Einsatz zu prüfen und zu tun?",
+  "a": "Akku laden, Sichtprüfung aller Geräte auf Beschädigungen, beschädigte Ausrüstung dem Ausbilder melden und dem Gerätewart übergeben, Material verlasten. Bei Elektrogeräten besonders Kabel und Stecker prüfen. Verbrenner: Benzinhahn schließen, nach dem Abkühlen betanken.",
+  "m": "laden, prüfen, melden, verlasten",
+  "e": "",
+  "src": "Fachinfo"
+ }
+]

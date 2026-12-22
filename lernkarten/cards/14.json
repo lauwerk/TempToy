@@ -1,0 +1,542 @@
+[
+ {
+  "id": "14-01",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Funkgerätetypen gibt es im BOS-Digitalfunk?",
+  "a": "HRT (Handheld Radio Terminal, Handfunkgerät), MRT (Mobile Radio Terminal, Fahrzeugfunkgerät), FRT (Fixed Radio Terminal, Dienststellengerät/Feststation).",
+  "m": "Hand – Mobil – Fest",
+  "e": "HRT und MRT haben bis auf wenige Einstellungen die gleichen Leistungsmerkmale: Mit beiden ist DMO (Einsatzstelle) und TMO (Leitstelle) möglich. Bedienelemente beim gleichen Hersteller gleich.",
+  "src": "Basis 14.3"
+ },
+ {
+  "id": "14-02",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Anforderungen gelten für BOS-Funkgeräte?",
+  "a": "Zertifiziert (arbeiten störungsfrei untereinander und mit dem Netz), hard- und softwaretechnische Schnittstellen zur Aktualisierung der Software, für spezielle Bereiche besondere Merkmale (z. B. ATEX = explosionsgeschützt).",
+  "m": "zertifiziert, updatefähig, ATEX",
+  "e": "",
+  "src": "Basis 14.3"
+ },
+ {
+  "id": "14-03",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Verkehrsarten gibt es, und wo kommen sie vor?",
+  "a": "Simplex (Wechselverkehr): abwechselnd Senden/Empfangen mit Sprechtaste – typisch im DMO. Halbduplex (bedingter Gegenverkehr): abwechselnd, Sprechtaste drücken und loslassen – typisch im TMO bei Gruppen- und Einzelgesprächen. Vollduplex (Gegenverkehr): gleichzeitig Senden und Empfangen wie beim Telefon, grüne Telefontaste, ressourcenintensiv.",
+  "m": "DMO Simplex – TMO Halbduplex – Telefon Vollduplex",
+  "e": "Laut Fachinformation ist Vollduplex auf bayerischen Endgeräten nicht verfügbar. Simplex = Regelbetriebsart im DMO, Halbduplex = Regel im TMO.",
+  "src": "Basis 14.3, Fachinfo"
+ },
+ {
+  "id": "14-04",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Bedienelemente hat ein Funkgerät?",
+  "a": "Display, LED-Anzeigen (rot/grün), Ein-/Aus-Taste, Drehknopf (Lautstärke, Gruppenwechsel, Status), Sprechtaste PTT (rechte Geräteseite), TMO/DMO-Taste, Notrufknopf (Kopfteil, gegen Versehen platziert, rote LED), Navigationstasten, Tastensperre, grüne/rote Hörertaste, Zifferntastatur (nur berechtigter Personenkreis), Mikrofon/Lautsprecher, Akku und BOS-Sicherheitskarte unter einer Abdeckung.",
+  "m": "",
+  "e": "PTT = Push to talk. Es gibt auch HRT ohne Zifferntastatur für den Normalgebrauch.",
+  "src": "Basis 14.3"
+ },
+ {
+  "id": "14-05",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wofür sind die grüne und die rote Hörertaste?",
+  "a": "Grüne Hörertaste: Einzelgespräch (Vollduplex im TMO) oder Verbindung ins öffentliche Telefonnetz einleiten – nur für berechtigten Personenkreis. Rote Hörertaste: Gespräch beenden oder Menü verlassen; kann auch Ein-/Ausschalttaste sein.",
+  "m": "grün = Anruf, rot = Ende",
+  "e": "",
+  "src": "Basis 14.3"
+ },
+ {
+  "id": "14-06",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie macht man einen Gruppenruf im TMO und DMO?",
+  "a": "Betriebsart wechseln (TMO bzw. DMO), Sprechtaste drücken, LED/Display beobachten, Freigabeton bzw. Freigabezeichen („Sprechen“) abwarten (Gesprächsaufbau bis ½ Sekunde), einsprechen, Sprechtaste loslassen um den Partner zu hören.",
+  "m": "Taste, Ton abwarten, sprechen, loslassen",
+  "e": "Nach dem Loslassen erscheint „Gruppengespräch“; das Gerät ist empfangsbereit, jedes Gruppenmitglied kann sofort einsprechen. Bei Rückkopplung nicht sendendes Gerät abschalten.",
+  "src": "Basis 14.3"
+ },
+ {
+  "id": "14-07",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie wechselt man Betriebsart und Gruppe?",
+  "a": "TMO/DMO-Wechsel über die dafür programmierte Taste oder Menü. Gruppenwechsel über Menü (Gruppenverzeichnis, Gruppe wählen, bestätigen mit Sprechtaste, Zeitüberschreitung oder „Wählen“) oder über Drehknopf (aktivieren, drehen, bestätigen) – oder per Gruppennummer-Eingabe über Tastatur. Gruppeneinstellung nach Weisung des Vorgesetzten.",
+  "m": "Modus, Gruppe, bestätigen",
+  "e": "",
+  "src": "Basis 14.3"
+ },
+ {
+  "id": "14-08",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie funktioniert ein Einzelruf (Halbduplex und Vollduplex)?",
+  "a": "Halbduplex: beim Teilnehmer erscheint „Einzelruf“, LED leuchtet, Signalton; er hat ca. 5 Sekunden zum Annehmen (sonst zurück in die Gruppe); Gespräch mit Sprechtaste; Ende mit roter Hörertaste oder mehrere Sekunden keine Sprechtaste. Vollduplex: Anzeige z. B. Telefon, Annahme mit grüner Hörertaste, Gespräch wie am Handy, Ende mit roter Hörertaste.",
+  "m": "5 Sekunden annehmen",
+  "e": "Teilnehmer müssen Einzelrufe nur empfangen können; Führen ist Führungskräften vorbehalten. Im DMO sperrt ein Einzelgespräch die DMO-Gruppe, Einzelruf nur in derselben Gruppe.",
+  "src": "Basis 14.3"
+ },
+ {
+  "id": "14-09",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie löst man den Notruf aus, und was passiert?",
+  "a": "Notruftaste (orange, im Kopfteil) ca. 2 Sekunden drücken. Das Mikrofon wird für einen programmierten Zeitraum freigeschaltet (Sprechtaste nicht nötig), alle der aktiven Gruppe hören mit, alle anderen Gespräche werden unterbrochen (höchste Priorität). Nach 90 Sekunden wechselt das Gerät in den Normalzustand. Vorzeitiges Zurücksetzen durch erneut ca. 2 Sekunden Notruftaste. Display: rotes Warndreieck, LED wechselt rot/grün.",
+  "m": "2 s drücken, 90 s Mikrofon offen",
+  "e": "TMO: Notruf in die aktive Gruppe und zur ILS (zusätzlich SDS, ggf. GPS-Daten). DMO: nur in die aktive Gruppe, kein Ruf an die ILS. Versehentlich ausgelöst: Kontakt zur ILS, Gerät nie einfach ausschalten! (Die Teilnehmerunterlage nennt die Taste „rot“, Ausbilderunterlage und Fachinformation „orange“.)",
+  "src": "Basis 14.2 / 14.3, Fachinfo"
+ },
+ {
+  "id": "14-10",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie ruft man Text- und Statusmitteilungen ab?",
+  "a": "Anzeige im Display (z. B. Briefumschlag) und blinkende LED; ggf. Taste (z. B. Modetaste) zum Aufruf oder über Menü; Löschen im Menü oder per vorprogrammierter Taste (z. B. rote Hörertaste). Im DMO Textnachrichten nur an die aktive Gruppe. Statusmitteilungen im DMO und TMO an die aktuelle Gruppe, im TMO auch an Einzelteilnehmer; Auswahl über Zifferntasten oder Menü.",
+  "m": "Briefumschlag = Nachricht",
+  "e": "Teilnehmer sollen Texte nur empfangen können; Versenden ist weiterführende Ausbildung.",
+  "src": "Basis 14.3"
+ },
+ {
+  "id": "14-11",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie wechselt man den Akku und pflegt das Funkgerät?",
+  "a": "Funkgerät vorher ausschalten, ggf. Gürtelclip anheben, Akkuverriegelung betätigen, Akku entnehmen, neuen einsetzen, auf sichere Verriegelung achten. Reinigung nur mit trockenem oder „nebelfeuchtem“ Tuch, an Kontakten und Gehäusefugen keine Feuchtigkeit lassen. Akkukontakte nicht durch Metall überbrücken (Schlüsselbund, Büroklammer). Batterie/Blindstecker/Zubehör nur bei ausgeschaltetem Gerät wechseln.",
+  "m": "erst aus, dann Akku",
+  "e": "",
+  "src": "Basis 14.3 / 14.6, Fachinfo"
+ },
+ {
+  "id": "14-12",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was ist die BOS-Sicherheitskarte?",
+  "a": "Karte, meist im Akkufach unter einer Abdeckung. Sie ermöglicht Authentifizierung und Ende-zu-Ende-Verschlüsselung und besitzt eine Sperrfunktion. Ohne Sicherheitskarte keine Teilnahme am Funknetz. Bei defektem Gerät Karte entfernen, nicht eingesetzte sicher verwahren, Missbrauch durch Unbefugte verhindern.",
+  "m": "ohne Karte kein Funk",
+  "e": "Zusätzlich Aufnahme für Micro-SD-Karte (später für größere Datenmengen).",
+  "src": "Basis 14.3, Fachinfo 2.1"
+ },
+ {
+  "id": "14-13",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Sicherheitsregeln gelten beim Umgang mit Handfunkgeräten?",
+  "a": "Lautstärke vor dem Ohr prüfen (nie direkt an das Ohr), beim Senden mindestens 10 cm Abstand zwischen Antenne und Kopf, Antenne senkrecht halten, nie ohne Antenne senden, nicht zu laut sprechen, Wartezeit nach Sprechtaste einhalten. In explosionsgefährdeten Bereichen nur zugelassene (Ex-geschützte) Geräte, nur zusammengehörige Komponenten. Sendeenergie kann Herzschrittmacher und Elektronik beeinflussen.",
+  "m": "10 cm, senkrecht, nie ohne Antenne",
+  "e": "Bei Gewitter: Funkbetrieb bei Übungen einstellen, Geräte ausschalten und nicht berühren; im Einsatz entscheidet der Einsatzleiter.",
+  "src": "Basis 14.5/14.6, Fachinfo 3.5"
+ },
+ {
+  "id": "14-14",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie verhält man sich bei Rückkopplung und lauter Umgebung?",
+  "a": "Rückkopplung (Lautsprecher eines nicht sendenden Geräts beaufschlagt das Mikrofon des sendenden): nicht sendendes Gerät abschalten bzw. leise drehen, Abstand vergrößern. Laute Umgebung: Lärm mit hohler Hand vom Mikrofon abschirmen, mit normaler Lautstärke möglichst nah am Mikrofon sprechen.",
+  "m": "leise drehen, hohle Hand",
+  "e": "HRT im TMO erst einschalten, wenn man aus dem Fahrzeug aussteigt; im ELW/MZF pro Gruppe nur ein Funkgerät schalten (Ausnahme Headset).",
+  "src": "Basis 14.6, Fachinfo 9.4"
+ },
+ {
+  "id": "14-15",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Frequenzbereiche nutzt der Digitalfunk, und was heißt TETRA 25?",
+  "a": "380 bis 385 MHz und 390 bis 395 MHz (TMO), im DMO 406 bis 410 MHz (laut Folie). Das TETRA-System stellt automatisch einen Verkehrskanal zur Verfügung. Kanalabstand 25 kHz, daher TETRA 25.",
+  "m": "380–385 und 390–395 MHz, 25 kHz",
+  "e": "1000 Hz = 1 kHz, 1000 kHz = 1 MHz, 1000 MHz = 1 GHz. Frequenz = Anzahl der Schwingungen pro Sekunde.",
+  "src": "Basis 14.2"
+ },
+ {
+  "id": "14-16",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie breiten sich Funkwellen aus, und was verbessert den Empfang?",
+  "a": "Geradlinig, quasioptisch (Sichtverbindung), werden an Gebäuden/Gelände reflektiert und gebeugt (Empfang auch ohne Sicht möglich), mit Entfernung und Materialdurchdringung geschwächt (Wände!). Digitalfunk bricht bei zu schwachem Signal ohne Vorwarnung ab (analog: Rauschen). Abhilfe: Körperdrehung oder geringfügiger Standortwechsel.",
+  "m": "quasioptisch, Standort wechseln",
+  "e": "Reichweite HRT ohne Netz: städtisch bis ca. 1,5 km, günstig bis ca. 6 km. Basisstation bei 20 m Antennenhöhe ca. 30 km. Funkschatten hinter Hindernissen. Antennen nicht oberhalb 3,5 m über Grund betreiben (besonders Gateway/Repeater).",
+  "src": "Basis 14.2, Fachinfo 3"
+ },
+ {
+  "id": "14-17",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie ist das TETRA-Netz aufgebaut?",
+  "a": "Ein gemeinsames digitales Funknetz aller BOS. Netzelemente: TETRA-Basisstationen (TBS), digitale Vermittlungsstellen (DXT), digitale Transitvermittlungsstellen (DXTT). An die Vermittlungsstellen sind die Integrierten Leitstellen (ILS) angebunden. Netzbetrieb heißt TMO.",
+  "m": "TBS – DXT – DXTT – ILS",
+  "e": "Nahezu alle Netzelemente redundant; Netz Management Center (NMC) zweimal vorhanden; Basisstationen in Ringstruktur.",
+  "src": "Basis 14.2, Fachinfo 5.1"
+ },
+ {
+  "id": "14-18",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Sicherheitsfunktionen gibt es im TETRA-Netz?",
+  "a": "Authentifizierung (Berechtigungsprüfung des Geräts beim Einschalten, Schlüsselabgleich Netz/Gerät – nur zugelassene Geräte), Luftschnittstellenverschlüsselung, Ende-zu-Ende-Verschlüsselung. Geräte können bei Verlust/Diebstahl von berechtigten Stellen temporär oder dauerhaft gesperrt werden.",
+  "m": "Authentifizierung ist die wichtigste für den Funker",
+  "e": "Sperren z. B. durch die ILS (TTB ILS).",
+  "src": "Basis 14.2"
+ },
+ {
+  "id": "14-19",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was bedeuten TMO und DMO, und wofür nutzt man sie?",
+  "a": "TMO = Trunked Mode Operation, Netzbetrieb (Netzressourcen nötig), ortsunabhängig, für Verbindung zur Leitstelle und überörtliche/BOS-übergreifende Kommunikation. DMO = Direct Mode Operation, Direktbetrieb (ohne Netz, Gerät zu Gerät), für den Einsatzstellenfunk. In beiden Gruppen- und Einzelkommunikation möglich.",
+  "m": "TMO Leitstelle – DMO Einsatzstelle",
+  "e": "Beispiel: Gruppenführer spricht per DMO mit Trupps und Maschinist; Maschinist hält über ein zweites Funkgerät im TMO Kontakt zur ILS.",
+  "src": "Basis 14.2"
+ },
+ {
+  "id": "14-20",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was ist Gruppenkommunikation und was Einzelkommunikation?",
+  "a": "Gruppenkommunikation = Regelkommunikation im TMO und DMO: einer spricht, alle Gruppenmitglieder hören; ressourcenschonend. Einzelkommunikation: nur mit Berechtigung, zwei Teilnehmer direkt (z. B. vertrauliche Infos), Anwahl über Telefonbuch; Teilnehmer sind für andere Rufe nicht erreichbar; bindet erhebliche Netzressourcen.",
+  "m": "Gruppe = Regel",
+  "e": "",
+  "src": "Basis 14.2"
+ },
+ {
+  "id": "14-21",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was ist ein Repeater und wer ordnet ihn an?",
+  "a": "Funktion eines Funkgeräts im DMO-Betrieb zur Reichweiten-(Verschiebung). Alle Geräte im Empfangsbereich zeigen „Repeater aktiv“. Einsatz wird vom Einheitsführer befohlen, nur ein Repeater pro DMO-Gruppe, der Standort darf nicht geändert werden, gleichzeitig Repeater und Gateway oder mehrere Repeater hintereinander nicht möglich.",
+  "m": "Einheitsführer befiehlt",
+  "e": "Fachinfo: Verschiebung statt Erweiterung – Teilnehmer, die vorher direkt erreichbar waren (B1), können nach Aktivierung nicht mehr erreichbar sein. Meldung an die ILS.",
+  "src": "Basis 14.2, Fachinfo 7.7/7.9"
+ },
+ {
+  "id": "14-22",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was ist ein Gateway und wer ordnet es an?",
+  "a": "Überleitung des Funkverkehrs aus einem Bereich ohne Netzanbindung (DMO) ins TETRA-Netz (TMO). Gateway-fähiges Gerät muss im Empfangsbereich der DMO-Geräte sein. Eine Gruppe im TMO und eine im DMO bestimmen, pro Gruppe nur ein Gateway. Aktivierung auf Weisung des Einheitsführers; wegen höherer Sende-/Empfangsleistung nur Fahrzeugfunkgeräte (MRT).",
+  "m": "nur MRT, nur ein Gateway je Gruppe",
+  "e": "Das Gerät mit Gateway kann selbst nicht an Gesprächen teilnehmen; nur Gruppengespräche. Meldung an die ILS; stationär betreiben.",
+  "src": "Basis 14.2, Fachinfo 7.8"
+ },
+ {
+  "id": "14-23",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Rechtsgrundlagen gelten für den Funkdienst?",
+  "a": "Fernmeldehoheit beim Bund. Telekommunikationsgesetz (TKG, Frequenzzuteilung, Fernmeldegeheimnis), Strafgesetzbuch, BDBOS-Gesetz (Bundesanstalt für den Digitalfunk), BOS-Funkrichtlinie, FwDV 810. Bundesnetzagentur überwacht das TKG.",
+  "m": "TKG, StGB, BDBOSG",
+  "e": "Verwaltungsabkommen Bund–Länder regelt Aufbau und Betrieb des Digitalfunks.",
+  "src": "Basis 14.1"
+ },
+ {
+  "id": "14-24",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was ist für Sprechfunker strafbar?",
+  "a": "Informationen und die Tatsache ihres Empfangs an Unbefugte mitteilen; unbeabsichtigt empfangene Nachrichten weitergeben; Nachrichten abhören, die nicht für die Funkanlage bestimmt sind. StGB: Verletzung der Vertraulichkeit des Wortes (unbefugtes Aufzeichnen), Privatgeheimnisse, Vorteilsnahme/Bestechlichkeit, Verletzung des Dienstgeheimnisses. Folgen: Freiheits- und Geldstrafen, Aberkennung öffentlicher Ämter.",
+  "m": "nichts weitergeben, nichts aufzeichnen",
+  "e": "Verpflichtung zur Verschwiegenheit nach dem Verpflichtungsgesetz, Niederschrift unterschreiben, durch den Kommandanten; bei Minderjährigen zusätzlich Erziehungsberechtigter, mit 18 wiederholen.",
+  "src": "Basis 14.1, Fachinfo 1.3"
+ },
+ {
+  "id": "14-25",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wer darf BOS-Funk nutzen?",
+  "a": "Polizeien der Länder und des Bundes, THW, Bundeszollverwaltung, kommunale Feuerwehren (BF, FF, PF), Werkfeuerwehren, sonstige öffentliche Feuerwehren (z. B. Bundeswehr) und staatliche Feuerwehrschulen, Katastrophenschutz, Rettungsdienst, mit Sicherheits- und Vollzugsaufgaben gesetzlich beauftragte Behörden.",
+  "m": "Polizei, THW, Zoll, Feuerwehr, KatS, Rettungsdienst",
+  "e": "",
+  "src": "Basis 14.1"
+ },
+ {
+  "id": "14-26",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Funk-Kennwörter haben die Organisationen?",
+  "a": "Feuerwehr Florian; Bayerisches Rotes Kreuz Rotkreuz; ASB Sama; Johanniter Akkon; Malteser Johannes; THW Heros; Bergwacht Bergwacht; Wasserwacht Wasserwacht; DLRG Pelikan; Katastrophenschutzbehörde Kater; Rettungs-/Intensivtransporthubschrauber Christoph; Integrierte Leitstelle Leitstelle; Staatsministerium des Innern Greif.",
+  "m": "Florian, Rotkreuz, Sama, Akkon, Johannes, Heros, Pelikan, Kater, Christoph",
+  "e": "Private RTH/Rettungsdienste: vom StMI nach Bedarf festgelegt.",
+  "src": "Basis 14.1"
+ },
+ {
+  "id": "14-27",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie setzt sich ein Funkrufname zusammen (Beispiel Florian Augsburg 1 40 3)?",
+  "a": "Organisationskennwort (Florian) – regionale Zuordnung (Kreis/Stadt, Landkreis mit gleichem Namen: „-Land“) – örtliche Zuordnung (1) – Funktionszuordnung (Fahrzeug-/Funktionskennzahl, 40) – Ordnungskennung (laufende Nummer, 3). Bei Handfunkgeräten wird die laufende Nummer mitgesprochen.",
+  "m": "Org – Region – Ort – Funktion – Ordnung",
+  "e": "Beispiele: Florian Regensburg-Land 1 (KBR), Florian Pfuhl 42/1-1 (HRT des Fahrzeugführers HLF 10). Zahl „1“ immer anfügen, auch bei nur einem Fahrzeug. Statt der Nummer kann die Funktion im Klartext gesprochen werden.",
+  "src": "Basis 14.1, Taschenkarte"
+ },
+ {
+  "id": "14-28",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was ist die OPTA?",
+  "a": "Operativ-Taktische Adresse: im Digitalfunk bestimmt sie den Rufnamen, wird vom sendenden Gerät an alle empfangenden übertragen und ermöglicht die bundesweite Identifikation (Bundesland, Organisation, Kreis). 24 Zeichen in 7 Blöcken: 1 Bundesland (2, BY), 2 Organisation (3, FW), 3 Region (3, KFZ-Kennzeichen, # für Landkreis), 4.1 örtliche Zuordnung (5), 4.2 taktische Funktion (8), 4.3 Ordnungskennung (2), 5 Ergänzung (1).",
+  "m": "24 Zeichen",
+  "e": "Ergänzung z. B. HLF20-3-2 = Handfunkgerät 2 des dritten HLF 20. Geburts-OPTA identifiziert das Gerät eindeutig, Alias-OPTA gibt die taktische Bezeichnung.",
+  "src": "Basis 14.1, Fachinfo 2.2"
+ },
+ {
+  "id": "14-29",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche zweiten Teilkennzahlen (Fahrzeugkennzahlen) gelten für Führungs- und Löschfahrzeuge?",
+  "a": "10 Kommandowagen KdoW; 11 Mehrzweckfahrzeug MZF; 12/13 Einsatzleitwagen ELW 1/2; 14 Mannschaftstransportwagen MTW; 20–23 Tanklöschfahrzeuge (TLF 2000 = 22, TLF 3000 = 21); 40 HLF 20; 41 LF 20; 42 HLF 10; 43 LF 10; 44 TSF; 45 TSA/GW-TS; 46 TSF-W; 47 MLF/StLF; 49 KLF.",
+  "m": "4x Löschfahrzeuge, 3x Drehleiter",
+  "e": "30 Drehleiter DL 23-12, 31 DL 18-12, 32 DL 12-9 (DLK 16), 33 Gelenk-/Teleskopmast, 34 Kranwagen, 35/36 Wechselladerfahrzeug.",
+  "src": "Taschenkarte Funkrufnamen"
+ },
+ {
+  "id": "14-30",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Kennzahlen haben Geräte- und Rüstwagen, Rettungsdienst und Wasserrettung?",
+  "a": "50 Gerätewagen GW/PKW; 51 GW-Öl; 52 GW-G (Gefahrgut); 53 GW-A/GW-S; 55 GW-L1/LKW ≤ 7,5 t; 56 GW-L2/LKW > 7,5 t; 57/58 Schlauchwagen; 59 sonstiger GW; 60–62 Rüstwagen RW 3/RW/RW 1; 63 Lichtmast; 66 ABC-Erkunder; 67/68 Dekon-P/-V; 70 ITW/NAW; 71 RTW; 72 KTW; 76 NEF; 79 First Responder; 91 GW Wasserrettung; 99 Boot.",
+  "m": "",
+  "e": "Die zweite Teilkennzahl steht für die taktische Unterscheidung.",
+  "src": "Taschenkarte Funkrufnamen"
+ },
+ {
+  "id": "14-31",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was bedeuten die funktions- und laufenden Kennzahlen im Rufnamen?",
+  "a": "Funktionsbezogene Kennzahl (erste Teilkennzahl): 1 Leiter der Organisationseinheit (z. B. KBR, SBR, Leiter BF, Kommandant), 2 stellvertretender Leiter (z. B. KBI, SBI), 3–5 weitere Führungsfunktionen, 9 sonstige Funktion. Dritte Teilkennzahl: laufende Nummerierung (1 bis n) gleicher Fahrzeuge.",
+  "m": "1 Leiter, 2 Stellvertreter",
+  "e": "Ruf z. B. „Florian Regensburg-Land 1“ (KBR), „Florian Kelheim 4“ (1. Kommandant, Hinweis des Ausbilders).",
+  "src": "Taschenkarte, Basis 14.1"
+ },
+ {
+  "id": "14-32",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie lautet der Grundsatz im Sprechfunkverkehr?",
+  "a": "So kurz wie möglich, so umfassend wie nötig. Begründung: Wechselverkehr, möglicherweise wartende andere Funkstellen, eindeutige Meldungen ersparen Rückfragen.",
+  "m": "kurz, aber umfassend",
+  "e": "",
+  "src": "Basis 14.4"
+ },
+ {
+  "id": "14-33",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Grundsätze gelten für den Sprechfunkverkehr?",
+  "a": "Strenge Funkdisziplin; Höflichkeitsformen unterlassen; deutlich und nicht zu schnell sprechen; nicht zu laut; Abkürzungen vermeiden; Zahlen unverwechselbar aussprechen; Personennamen und Amtsbezeichnungen nur in begründeten Fällen; Eigennamen und schwer verständliche Wörter buchstabieren; mit „Sie“ anreden. Außerdem: vor dem Sprechen hören, ob die Gruppe frei ist; keine laufenden Gespräche unterbrechen (außer Notfall); Signalton abwarten; nie ohne Antenne senden; nicht verwendete Geräte ausschalten.",
+  "m": "Funkdisziplin, kein bitte/danke, Sie",
+  "e": "Funkdisziplin: kein Scherzen, Beleidigen, absichtliches Stören, unnötiges Drücken der Sendetaste, unerlaubtes Unterbrechen.",
+  "src": "Basis 14.4, Fachinfo 9"
+ },
+ {
+  "id": "14-34",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie spricht man Zahlen im Sprechfunk?",
+  "a": "Immer einzeln: 0 null, 1 eins, 2 zwo, 3 drei, 4 vier, 5 fünf, 6 sechs, 7 sieben, 8 acht, 9 neun. „Zwo“ statt „zwei“ wegen Verwechslung mit „drei“.",
+  "m": "zwo",
+  "e": "Beispiel: 89 wird als „acht neun“ gesprochen; Uhrzeit „1-2-4-8“.",
+  "src": "Fachinfo 9.2, 10.1"
+ },
+ {
+  "id": "14-35",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie läuft das normale Verfahren ab?",
+  "a": "Anruf: Rufname der Gegenstelle – „von“ – eigener Rufname – (Ankündigung) – „kommen“. Anrufantwort: „Hier“ – eigener Rufname – „kommen“. Dann Nachricht, abgeschlossen mit „kommen“ (vorher deutliche Sprechpause). Empfang: „verstanden“, Verkehrsschluss „Ende“.",
+  "m": "von … kommen / hier … kommen / … verstanden Ende",
+  "e": "Beispiel: „Florian Y von Florian X – kommen.“ „Hier Florian Y – kommen.“ „Frage Standort – kommen.“ „Standort Hauptplatz – kommen.“ „Verstanden – Ende.“",
+  "src": "Basis 14.4"
+ },
+ {
+  "id": "14-36",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie läuft das verkürzte Verfahren ab?",
+  "a": "Bei sicherer Funkverbindung und eingespieltem Funkverkehr: nach dem Anruf folgt unmittelbar die Nachricht; die aufnehmende Funkstelle fasst Anrufantwort und Empfangsbestätigung zusammen: „Hier … verstanden – Ende“.",
+  "m": "Anruf+Nachricht, Antwort+Verstanden",
+  "e": "Beispiel: „Florian Y von Florian X, Wasser marsch – kommen.“ – „Hier Florian Y – verstanden Ende.“",
+  "src": "Basis 14.4"
+ },
+ {
+  "id": "14-37",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was sagt man, wenn man nicht sofort antworten kann oder nicht verstanden wurde?",
+  "a": "Kann die angerufene Stelle das Gespräch nicht sofort aufnehmen: nach der Anrufantwort statt „kommen“ „Warten!“ und in Kürze wieder melden. Kann sie wegen schlechter Verständigung oder Lage gar nicht aufnehmen: „Ich rufe wieder – Ende“ (Fachinfo: „ich rufe zurück“).",
+  "m": "Warten! / Ich rufe wieder",
+  "e": "Meldet sich die Gegenstelle auch beim 2. Anruf nicht, kann die Nachricht „blind“ abgesetzt werden (ohne „kommen“, zweimal durchgeben).",
+  "src": "Basis 14.4, Fachinfo 9.5"
+ },
+ {
+  "id": "14-38",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wann sagt man „verstanden“?",
+  "a": "Nur wenn der Gesprächsinhalt tatsächlich ohne Zweifel verstanden wurde. In allen anderen Fällen die sendende Funkstelle zur Wiederholung auffordern.",
+  "m": "nur bei ohne Zweifel",
+  "e": "Verstanden – (ggf. Uhrzeit) – Ende = Empfangsbestätigung und Verkehrsschluss. Nicht „Hört!“, nicht „Absetzen!“, nicht „für“.",
+  "src": "Basis 14.4"
+ },
+ {
+  "id": "14-39",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie fordert man eine Wiederholung an und wie antwortet man?",
+  "a": "„Wiederholen Sie …“ (ggf. „alles nach …“, „alles vor …“, „alles zwischen … und …“), ohne weitere Begründung. Die sendende Stelle beginnt mit „Ich wiederhole …“.",
+  "m": "Wiederholen Sie / Ich wiederhole",
+  "e": "",
+  "src": "Basis 14.4"
+ },
+ {
+  "id": "14-40",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was sind die weiteren festen Betriebsworte?",
+  "a": "Frage (jede Frage einleiten, Standardfragen: Frage Standort? Frage Uhrzeit? Frage Einsatzauftrag?); Buchstabieren Sie / Ich buchstabiere (vor jedem buchstabierten Wort); Ich berichtige (mit dem letzten richtig gesprochenen Wort weiter); Übung (zu Beginn und in Zeitabständen); Tatsache (echte Meldung während der Übung); Mayday (Einsatzkräfte in Not).",
+  "m": "Frage, buchstabiere, berichtige, Übung, Tatsache, Mayday",
+  "e": "„Hört“ ist kein Betriebswort! Bei Übungsbeginn: „Hier Florian … Auf dieser Gesprächsgruppe findet eine Übung statt.“",
+  "src": "Basis 14.4, Fachinfo"
+ },
+ {
+  "id": "14-41",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie lautet das Inland-Buchstabieralphabet von A bis M?",
+  "a": "A Anton, Ä Ärger, B Berta, C Cäsar, Ch Charlotte, D Dora, E Emil, F Friedrich, G Gustav, H Heinrich, I Ida, J Julius, K Kaufmann, L Ludwig, M Martha.",
+  "m": "Anton, Berta, Cäsar, Dora, Emil, …",
+  "e": "Im BOS-Funk im innerdeutschen Verkehr ausschließlich das Inland-Alphabet.",
+  "src": "Buchstabiertafel"
+ },
+ {
+  "id": "14-42",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie lautet das Inland-Buchstabieralphabet von N bis Z?",
+  "a": "N Nordpol, O Otto, Ö Ökonom, P Paula, Q Quelle, R Richard, S Samuel, Sch Schule, T Theodor, U Ulrich, Ü Übermut, V Viktor, W Wilhelm, X Xanthippe, Y Ypsilon, Z Zacharias.",
+  "m": "Nordpol, Otto, Paula, Quelle, …",
+  "e": "",
+  "src": "Buchstabiertafel"
+ },
+ {
+  "id": "14-43",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wann gilt das NATO-Alphabet?",
+  "a": "Im Verkehr mit militärischen Dienststellen, vor allem international (z. B. Flugfunk), oder mit Dienststellen des Warndienstes muss mit dem NATO-Alphabet gerechnet werden (Alfa, Bravo, Charlie, Delta, Echo, Foxtrott, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-Ray, Yankee, Zulu).",
+  "m": "Inland normal, NATO militärisch",
+  "e": "",
+  "src": "Buchstabiertafel"
+ },
+ {
+  "id": "14-44",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie läuft ein Sammelruf ab?",
+  "a": "Mehrere Funkstellen gleichzeitig anrufen. Anruf beginnt mit „Hier“ + eigener Rufname (bzw. eigener Rufname „an alle“), dann Rufnamen der Gerufenen, ggf. Ankündigung (z. B. „Uhrzeitvergleich“) oder Hinweis, ob Empfangsbestätigung gegeben werden soll. Einschränkungen: „an alle außer …“, „an alle im Bereich …“. Wird bestätigt, wird jede Stelle einzeln aufgefordert. Normales oder verkürztes Verfahren.",
+  "m": "Hier … an alle",
+  "e": "Beispiel Verwendung: Gruppenwechsel anordnen (z. B. bei HRT im Einsatzstellenverkehr). Eine Durchsage wird im Gegensatz zum Sammelruf nicht bestätigt.",
+  "src": "Basis 14.4, Fachinfo 9.5"
+ },
+ {
+  "id": "14-45",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Nachrichtenarten und Vorrangstufen gibt es?",
+  "a": "Formlose Nachrichten: Gespräch (unmittelbarer Informationsaustausch) und Durchsage (Beförderung in eine Richtung, oft stichwortartig). Vorrangstufen: Einfach (kein Vermerk, Reihenfolge des Eingangs), Sofort (dringend, vor Einfach, bestehender Verkehr wird nicht unterbrochen), Blitz (sehr dringend: Schutz menschlichen Lebens, Kapitalverbrechen, Katastrophen; unterbricht niedrigere), Staatsnot (nur Bundes- und Landesregierungen, vor allem anderen).",
+  "m": "Einfach – Sofort – Blitz – Staatsnot",
+  "e": "Die Vorrangstufe legt der Aufgeber fest. Vermerke wie „Eilt“ haben keinen Einfluss. Im Digitalfunk hat zurzeit nur der Notruf technisch oberste Priorität.",
+  "src": "Basis 14.4"
+ },
+ {
+  "id": "14-46",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie melden sich Funkstellen an und ab?",
+  "a": "Jede Funkstelle meldet sich beim Eintreten in den Funkverkehrskreis an und beim Verlassen (vor Abschaltung des Funkgeräts oder vor einer Gruppenumschaltung) ab. Beim Eintreten in andere Funkverkehrskreise ist bei der Anmeldung der Grund anzugeben.",
+  "m": "an – ab",
+  "e": "",
+  "src": "Basis 14.4"
+ },
+ {
+  "id": "14-47",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Rückmeldungen gibt es im Einsatz?",
+  "a": "Ausrückemeldung (beim Verlassen des Standorts, Meldebild bestätigen), Eintreffmeldung („Einsatzstelle an“), Lagemeldung, Nachforderung, Schlussmeldung („Einsatztätigkeit beendet, wir rücken ein“), Bereitmeldung („wir sind wieder einsatzbereit“), Einrückmeldung („sind eingerückt, schalten ab“). In der Regel auf Weisung der Führungskraft.",
+  "m": "Ausrücken – Eintreffen – Lage – Nachforderung – Schluss – Bereit – Einrücken",
+  "e": "",
+  "src": "Basis 14.4"
+ },
+ {
+  "id": "14-48",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie ist die Lagemeldung aufgebaut?",
+  "a": "Einsatzort (Wo bin ich?), Lage (Was ist hier los?), Maßnahmen (Was habe ich getan?), Zeit-/Kräftebedarf (Was brauche ich noch?).",
+  "m": "Ort – Lage – Maßnahmen – Bedarf",
+  "e": "Beispiel: „Lagemeldung von Zugführer Löschzug 2: Bahnhofstraße 12, Zimmerbrand im 1. OG, 2 PA und 1 C-Rohr im Einsatz, Feuer in Gewalt, keine weiteren Kräfte.“",
+  "src": "Basis 14.4"
+ },
+ {
+  "id": "14-49",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was sind FMS-Statusmeldungen, und wo werden sie gesendet?",
+  "a": "Funkmeldesystem: kurze Textmitteilungen mit Funkrufnamen und Statusinformation (Zifferntasten), entlasten den Sprechfunk und sind über den Einsatzleitrechner auswertbar. Nur im TMO, mit Einzel- und Gruppenadressierung; im TMO durch langes Drücken der Ziffer. Status 0–9 sind bundeseinheitlich.",
+  "m": "nur TMO, 0–9",
+  "e": "",
+  "src": "Basis 14.4, Fachinfo 6.3"
+ },
+ {
+  "id": "14-50",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was bedeuten die BOS-Status 0 bis 9?",
+  "a": "0 Priorität sprechen; 1 Einsatzbereit Funk; 2 Einsatzbereit Wache; 3 Einsatzübernahme; 4 Einsatzort; 5 Sprechwunsch; 6 Nicht einsatzbereit; 7 Einsatzgebunden; 8 Bedingt verfügbar; 9 Quittung/Fremdanmeldung.",
+  "m": "1 Funk, 2 Wache, 3 übernommen, 4 Ort, 5 Sprechwunsch, 6 nicht bereit",
+  "e": "",
+  "src": "Fachinfo Tabelle 4"
+ },
+ {
+  "id": "14-51",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Welche Verkehrsformen gibt es bei Feuerwehr und Rettungsdienst?",
+  "a": "Feuerwehr in der Regel „Kreisverkehr“ (mehrere Funkstellen gleichberechtigt, eine mit der Leitung beauftragt). Rettungsdienst „Sternverkehr“ (Koordination über die Leitstelle ILS).",
+  "m": "Feuerwehr Kreis, RD Stern",
+  "e": "",
+  "src": "Fachinfo 9.5"
+ },
+ {
+  "id": "14-52",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie reagiert das Funknetz bei Ausfall: was ist Fallback?",
+  "a": "Fällt der Übertragungsweg einer Basisstation zur Vermittlungsstelle aus, schaltet sie automatisch in den Fallback (Rückfallmodus): Funkverkehr mit den dort eingebuchten Geräten bleibt bestehen, aber keine Verbindung zur ILS/EZ oder anderen Zellen; Anzeige/Tonsignal am Gerät beachten.",
+  "m": "Fallback = Insel",
+  "e": "Bei Ausfall einer einzelnen Basisstation bucht sich das Gerät automatisch in eine andere ein.",
+  "src": "Fachinfo 6.1.3"
+ },
+ {
+  "id": "14-53",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie sieht die Betriebsorganisation des Digitalfunks aus?",
+  "a": "BDBOS (Bund, Sitz Berlin: Zertifizierung, NMC), Koordinierende Stelle (Innenministerium, strategisch), Autorisierte Stelle Bayern (beim Landeskriminalamt, Netzmanagement, Kontakt nur über die TTB), Taktisch Technische Betriebsstelle (TTB: TTB ILS betrieblicher Support rund um die Uhr, z. B. Sperren, Gruppen; TTB KVB Geräteverwaltung/Updates; TTB Org bei Hilfsorganisationen).",
+  "m": "Bund – KS – AS – TTB",
+  "e": "",
+  "src": "Fachinfo 4"
+ },
+ {
+  "id": "14-54",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Was sind Objektfunkversorgungsanlagen (OV)?",
+  "a": "Anlagen für Funkversorgung in Gebäuden/Tunneln: TMO-Repeater (Netz im Objekt, alle TMO-Gruppen verfügbar), DMO-Repeater (DMO1a/1b, nur auf der programmierten DMO_OV-Rufgruppe, HRT-Repeater verboten), TMOa-Anlage (eigene autarke Funkzelle, Netzkenner 1010/1011 einstellen, keine Verbindung zur Leitstelle). Grundlage u. a. Art. 12 BayBO.",
+  "m": "TMO-Repeater, DMO-Repeater, TMOa",
+  "e": "Welche Anlagenart verbaut ist, bei der TTB erfragen.",
+  "src": "Fachinfo 8"
+ },
+ {
+  "id": "14-55",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Übung: Sie wollen als Truppführer dem Gruppenführer melden, dass der Brand unter Kontrolle ist (Beispiel Rufnamen frei). Wie lautet der Funkspruch?",
+  "a": "„<Gruppenführer> von <eigener Rufname> – Brand unter Kontrolle – kommen.“ Antwort: „Hier <Gruppenführer> – verstanden – Ende.“ (verkürztes Verfahren).",
+  "m": "von … Nachricht … kommen",
+  "e": "Kurz, ohne Höflichkeitsformen, Rufnamen beider Stellen, Betriebsworte „von“, „kommen“.",
+  "src": "Basis 14.6 Arbeitsblatt"
+ },
+ {
+  "id": "14-56",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Übung: Als Truppführer finden Sie im Gebäude eine verletzte Person. Wie melden Sie das dem Staffelführer?",
+  "a": "Rufname Staffelführer „von“ eigener Rufname, „verletzte Person im Gebäude gefunden, kommen zum Ausgang“ – „kommen“. Keine Namen, Abkürzungen vermeiden, kurze Sätze.",
+  "m": "kurz, eindeutig",
+  "e": "Aufgabe 4 des Arbeitsblattes DMO.",
+  "src": "Basis 14.6 Arbeitsblatt"
+ },
+ {
+  "id": "14-57",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Übung: Wie setzt man als Angriffstruppführer den Notruf ab (Kamerad gestolpert, kann sich nicht selbst retten)?",
+  "a": "Notruftaste ca. 2 Sekunden gedrückt halten, ins offene Mikrofon sprechen („Mayday“ plus Lage), nach etwa 1 Minute (oder 90 s automatisch) wieder zurücksetzen durch erneut ca. 2 Sekunden Notruftaste.",
+  "m": "2 s drücken – Mayday",
+  "e": "Im DMO bleibt der Notruf in der aktiven Gruppe (keine Meldung an die ILS).",
+  "src": "Basis 14.6 Arbeitsblatt, 14.3"
+ },
+ {
+  "id": "14-58",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Übung: Wie fragt man einen Trupp nach der Ordnungskennung für ein TSF und buchstabiert die Abkürzung?",
+  "a": "„<Rufname Gegenstelle> von <eigener Rufname> – Frage Ordnungskennung TSF – Ich buchstabiere: Theodor Samuel Friedrich – kommen.“",
+  "m": "Frage … Ich buchstabiere",
+  "e": "Zahlen/Kennzahlen: TSF = 44, Ordnungskennung = laufende Nummer.",
+  "src": "Basis 14.6 Arbeitsblatt"
+ },
+ {
+  "id": "14-59",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie vermeidet man Fehler beim Funken mit einem Handfunkgerät im Einsatz?",
+  "a": "Antenne senkrecht, nach Sprechtaste Freigabeton abwarten, normale Lautstärke, kurze einfache Sätze, feste Betriebsworte, bei schlechtem Empfang Standort/Körperhaltung ändern und die Funkversorgungslücke der Leitstelle melden, Gruppe nach Weisung einstellen.",
+  "m": "senkrecht, abwarten, kurz",
+  "e": "",
+  "src": "Basis 14.5/14.6"
+ },
+ {
+  "id": "14-60",
+  "mod": "Modul 14 · Sprechfunk",
+  "q": "Wie sind die Aufgaben im Einsatz auf TMO und DMO verteilt (Beispiel Löschgruppe)?",
+  "a": "DMO: Gruppenführer mit den unterstellten Trupps und dem Maschinisten an der Einsatzstelle. TMO: der Maschinist hält über ein zweites Funkgerät Kontakt zur ILS. Meldungen an die Leitstelle laufen über TMO.",
+  "m": "Einsatzstelle DMO – Leitstelle TMO",
+  "e": "",
+  "src": "Basis 14.2"
+ }
+]

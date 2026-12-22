@@ -1,0 +1,398 @@
+[
+ {
+  "id": "13-01",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wofür steht ABC bei Gefahrstoffen, und was sind Beispiele?",
+  "a": "A = atomare Gefahren (z. B. radioaktive Strahlung auf den Körper), B = biologische Gefahren (z. B. Ansteckung durch infektiöse Stoffe), C = chemische Gefahren (z. B. Verätzung, Explosion, Vergiftung).",
+  "m": "A Strahlung – B Ansteckung – C Chemie",
+  "e": "Stoffe, von denen diese Gefahren ausgehen, heißen ABC-Gefahrstoffe. Die Ausbildung vermittelt Gefahren, Vorkommen und Erkennen.",
+  "src": "Basis 12.1"
+ },
+ {
+  "id": "13-02",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wie lautet die GAMS-Regel?",
+  "a": "Gefahr erkennen – Absperren – Menschenrettung durchführen – Spezialkräfte alarmieren.",
+  "m": "G-A-M-S",
+  "e": "Merkhilfe für die Erstmaßnahmen nach FwDV 500. Sie gelten für alle Feuerwehren unabhängig von der technischen Ausstattung; ergänzende Maßnahmen führen Feuerwehren mit umfassender ABC-Ausbildung und -Ausrüstung durch.",
+  "src": "Basis 12.1 / 12.2"
+ },
+ {
+  "id": "13-03",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Woran kann man ABC-Gefahrstoffe erkennen (Arten der Kennzeichnung)?",
+  "a": "Gefahrzettel, Gefahrensymbole, Hinweisschilder, Farbkennzeichnungen, schriftliche Weisungen nach ADR und Beförderungspapiere, orangefarbene Warntafel ohne oder mit Ziffern. Zusätzlich: ungewöhnliche Rauch- und Nebelbildung, ortsunübliche Gerüche, außergewöhnliche Symptome von Betroffenen, Messungen.",
+  "m": "Zettel, Symbole, Schilder, Farben, Papiere, Tafel",
+  "e": "",
+  "src": "Basis 12.1"
+ },
+ {
+  "id": "13-04",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was bedeuten die beiden Zahlen auf der orangefarbenen Warntafel?",
+  "a": "Obere Hälfte: Nummer zur Kennzeichnung der Gefahr (Gefahrnummer, 2 oder 3 Ziffern). Untere Hälfte: Nummer zur Kennzeichnung des Stoffes (UN-Nummer).",
+  "m": "oben Gefahr, unten Stoff",
+  "e": "Beispiel 33 / 1203: leicht entzündbarer flüssiger Stoff, UN 1203 (Benzin; Beispiel von Claude ergänzt, steht so nicht in der Unterlage). Die Tafel ohne Zahlen ist ein allgemeiner Hinweis auf gefährliche Güter (z. B. Stückgut, Mehrkammertank).",
+  "src": "Basis 12.1"
+ },
+ {
+  "id": "13-05",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was bedeuten die Ziffern der Gefahrnummer (2, 3, 4, 5, 6, 7, 8, 9)?",
+  "a": "2 = Entweichen von Gas durch Druck oder chemische Reaktion; 3 = Entzündbarkeit flüssiger Stoffe (Dämpfe) und Gase oder selbsterhitzungsfähiger flüssiger Stoff; 4 = Entzündbarkeit fester Stoffe oder selbsterhitzungsfähiger fester Stoff; 5 = oxidierende (brandfördernde) Wirkung; 6 = Giftigkeit oder Ansteckungsgefahr; 7 = Radioaktivität; 8 = Ätzwirkung; 9 = Gefahr einer spontanen heftigen Reaktion.",
+  "m": "2 Gas – 3 flüssig brennbar – 4 fest brennbar – 5 Oxidation – 6 Gift – 7 Strahlung – 8 Ätzend – 9 heftige Reaktion",
+  "e": "",
+  "src": "Basis 12.1"
+ },
+ {
+  "id": "13-06",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was bedeuten doppelte Ziffer, angehängte Null und vorangestelltes X bei der Gefahrnummer?",
+  "a": "Verdopplung einer Ziffer = Zunahme der Gefahr (z. B. 33 = leicht entzündbar, 66 = sehr giftig). Angehängte Null = Gefahr durch eine einzige Ziffer ausreichend beschrieben (z. B. 30). X davor = Stoff reagiert in gefährlicher Weise mit Wasser (kein Wasser!).",
+  "m": "doppelt = mehr, 0 = nur das, X = kein Wasser",
+  "e": "Beispiel X886: stark ätzender, giftiger Stoff, der mit Wasser gefährlich reagiert.",
+  "src": "Basis 12.1"
+ },
+ {
+  "id": "13-07",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was bedeuten diese Gefahrnummern: 33, 30, 80, 90?",
+  "a": "33 = leicht entzündbarer flüssiger Stoff (Flammpunkt unter 23 °C); 30 = entzündbarer flüssiger Stoff (Flammpunkt 23–60 °C); 80 = ätzender oder schwach ätzender Stoff; 90 = umweltgefährdender Stoff, verschiedene gefährliche Stoffe.",
+  "m": "",
+  "e": "Weitere Beispiele aus der Liste: 23 entzündbares Gas, 20 erstickendes Gas, 26 giftiges Gas, 50 oxidierend, 60 giftig, 66 sehr giftig, 70 radioaktiv, 88 stark ätzend, 99 erwärmte gefährliche Stoffe.",
+  "src": "Fachinfo Anhang A1"
+ },
+ {
+  "id": "13-08",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Welche Rechtsgebiete kennzeichnen gefährliche Stoffe?",
+  "a": "Transportrecht (Gefahrguttransporte), Umgangsrecht (Strahlenschutzrecht, Chemikalienrecht) und Arbeitsschutzrecht.",
+  "m": "Transport – Umgang – Arbeitsschutz",
+  "e": "Piktogramme sind meist gleich (z. B. Flamme, Totenkopf), unterscheiden sich aber in Form und Farbe.",
+  "src": "Fachinfo 03-025"
+ },
+ {
+  "id": "13-09",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Welche Regelwerke gelten für Gefahrguttransporte?",
+  "a": "In Deutschland die GGVSEB (Straße, Eisenbahn, Binnenschifffahrt) und international ADR (Straße), RID (Eisenbahn), ADN (Binnenwasserstraßen).",
+  "m": "ADR Straße – RID Schiene – ADN Wasser",
+  "e": "",
+  "src": "Fachinfo 03-025"
+ },
+ {
+  "id": "13-10",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Welche Gefahrgutklassen gibt es (1 bis 9)?",
+  "a": "1 Explosive Stoffe; 2 Gase (2.1 entzündbar, 2.2 nicht entzündbar/nicht giftig, 2.3 giftig); 3 entzündbare flüssige Stoffe; 4.1 entzündbare feste Stoffe; 4.2 selbstentzündliche Stoffe; 4.3 Stoffe, die mit Wasser entzündbare Gase entwickeln; 5.1 oxidierend; 5.2 organische Peroxide; 6.1 giftig; 6.2 ansteckungsgefährlich; 7 radioaktiv; 8 ätzend; 9 verschiedene gefährliche Stoffe und Gegenstände.",
+  "m": "1 Bumm, 2 Gas, 3 flüssig, 4 fest, 5 Oxidation, 6 Gift/Erreger, 7 Strahlung, 8 Säure, 9 Rest",
+  "e": "Gefahrzettel auf Versandstücken, Großzettel (Placards) auf Fahrzeugen und Containern.",
+  "src": "Fachinfo 2.2"
+ },
+ {
+  "id": "13-11",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wie sind explosive Stoffe (Klasse 1) in Unterklassen eingeteilt?",
+  "a": "1.1 massenexplosionsfähig; 1.2 Splitter-, Spreng- und Wurfstücke, nicht massenexplosionsfähig; 1.3 Feuergefahr mit geringer Luftdruck- oder Splitterwirkung; 1.4 nur geringe Explosionsgefahr, Wirkung bleibt im Wesentlichen auf das Versandstück beschränkt; 1.5 sehr unempfindliche massenexplosionsfähige Stoffe; 1.6 extrem unempfindliche Gegenstände.",
+  "m": "1.1 Massen – 1.4 gering – 1.6 extrem unempfindlich",
+  "e": "Die Verträglichkeitsgruppe (Buchstabe A–L ohne I, N oder S) regelt, was zusammengepackt werden darf.",
+  "src": "Fachinfo 2.2"
+ },
+ {
+  "id": "13-12",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wie sind entzündbare flüssige Stoffe (Klasse 3) nach Verpackungsgruppe eingeteilt?",
+  "a": "I: Siedebeginn unter 35 °C. II: Flammpunkt unter 23 °C und Siedebeginn über 35 °C. III: Flammpunkt 23 bis 60 °C und Siedebeginn über 35 °C.",
+  "m": "I Siedebeginn < 35, II FP < 23, III FP 23–60",
+  "e": "",
+  "src": "Fachinfo 2.2"
+ },
+ {
+  "id": "13-13",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was ist der Unterschied zwischen pyrophoren und selbsterhitzungsfähigen Stoffen (Klasse 4.2)?",
+  "a": "Pyrophore Stoffe entzünden sich in Berührung mit Luft schon in kleinen Mengen innerhalb von fünf Minuten. Selbsterhitzungsfähige Stoffe können sich nur in großen Mengen (mehrere Kilogramm) und nach längerer Zeit (Stunden oder Tage) entzünden.",
+  "m": "pyrophor = 5 Minuten",
+  "e": "",
+  "src": "Fachinfo 2.2"
+ },
+ {
+  "id": "13-14",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wann gilt ein Stoff als oxidierend (5.1) und was sind organische Peroxide (5.2)?",
+  "a": "5.1: Stoffe, die selbst nicht unbedingt brennbar sind, aber durch Abgabe von Sauerstoff einen Brand verursachen oder unterstützen. 5.2: können sich bei normalen oder erhöhten Temperaturen exotherm zersetzen (ausgelöst durch Wärme, Verunreinigungen, Reibung, Stoß), brennen oft heftig, können unter Einschluss explosionsartig zerfallen.",
+  "m": "5.1 liefert Sauerstoff",
+  "e": "",
+  "src": "Fachinfo 2.2"
+ },
+ {
+  "id": "13-15",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was ist ein giftiger Stoff (6.1), was ein ansteckungsgefährlicher (6.2)?",
+  "a": "6.1: führt schon bei einmaliger oder kurzdauernder Einwirkung kleiner Mengen beim Einatmen, bei Hautaufnahme oder Einnahme zu Gesundheitsschäden oder zum Tod. 6.2: Stoffe, die Krankheitserreger (Bakterien, Viren, Parasiten, Pilze, Prionen) enthalten oder enthalten dürften.",
+  "m": "6.1 Gift, 6.2 Erreger",
+  "e": "",
+  "src": "Fachinfo 2.2"
+ },
+ {
+  "id": "13-16",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was zeichnet Klasse 8 (ätzend) und Klasse 9 aus?",
+  "a": "Klasse 8: Stoffe, die die Haut irreversibel schädigen oder Güter und Transportmittel beschädigen/zerstören; auch Stoffe, die erst mit Wasser einen ätzenden Stoff oder mit Luftfeuchtigkeit ätzende Dämpfe bilden. Klasse 9: Gefahren, die in keine andere Klasse passen (Feinstaub, Dioxinbildner im Brandfall, entzündbare Dämpfe, Rettungsmittel, umweltgefährdende Stoffe, erwärmte Stoffe, Lithiumbatterien).",
+  "m": "8 ätzt, 9 Sammelklasse",
+  "e": "",
+  "src": "Fachinfo 2.2"
+ },
+ {
+  "id": "13-17",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wie werden radioaktive Versandstücke gekennzeichnet (Kategorie I-WEISS, II-GELB, III-GELB)?",
+  "a": "I-WEISS: ≤ 5 µSv/h an der Oberfläche. II-GELB: ≤ 0,5 mSv/h an der Oberfläche, ≤ 10 µSv/h in 1 m, Transportkennzahl ≤ 1. III-GELB: ≤ 2 mSv/h, ≤ 100 µSv/h in 1 m, TI ≤ 10. III-GELB „unter ausschließlicher Verwendung“: ≤ 10 mSv/h, > 100 µSv/h in 1 m, TI > 10.",
+  "m": "weiß schwach – gelb stärker",
+  "e": "Transportkennzahl: TI × 10 = Dosisleistung in µSv/h in 1 m Abstand. Nicht mit Gefahrengruppen I–III verwechseln! Spaltbare Stoffe: Gefahrzettel mit Kritikalitätssicherheitskennzahl (CSI, max. 50, unter ausschließlicher Verwendung 100).",
+  "src": "Fachinfo 6.2"
+ },
+ {
+  "id": "13-18",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wo findet man das Beförderungspapier, und was bedeutet das Piktogramm „e“?",
+  "a": "Das Beförderungspapier muss im Fahrzeug mitgeführt werden und gibt detailliert Art und Menge der Gefahrgüter an. Das Piktogramm „e“ an Vorder-/Rückseite oder an beiden Zugängen zum Führerhaus zeigt ein elektronisches Beförderungspapier (Smartphone, Tablet). Ist das Gerät nach Unfall/Brand defekt, kann die integrierte Leitstelle es anfordern.",
+  "m": "e = elektronisch → Leitstelle",
+  "e": "Im Einsatz: Beförderungspapier aus dem Führerhaus bergen und Kennzeichnung zurückmelden.",
+  "src": "Fachinfo 2.3, Basis 12.2"
+ },
+ {
+  "id": "13-19",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was gilt bei begrenzten und freigestellten Mengen?",
+  "a": "Gefährliche Güter in begrenzten Mengen (LQ) können ohne orange Warntafel und ohne Beförderungspapier befördert werden; die Versandstücke tragen das LQ-Kennzeichen (Raute mit schwarzer Spitze oben und unten). Bei über 8 t Bruttomasse auf einer Einheit über 12 t muss auch das Fahrzeug vorne und hinten gekennzeichnet sein. Freigestellte Mengen tragen einen eigenen Aufkleber, Fahrzeug nicht gekennzeichnet.",
+  "m": "LQ = Raute",
+  "e": "",
+  "src": "Fachinfo 2.4/2.5"
+ },
+ {
+  "id": "13-20",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wie sind Eisenbahnkesselwagen und Binnenschiffe gekennzeichnet?",
+  "a": "Kesselwagen für verflüssigte, tiefgekühlte oder gelöste Gase: etwa 30 cm breiter nicht rückstrahlender orangefarbener Streifen in Höhe der Tankachse. Rangierzettel: „Vorsichtig verschieben“, „Abstoß- und Ablaufverbot“. Binnenschiffe (ADN): bei Tag blaue Kegel, bei Nacht blaue Lichter (ein, zwei oder drei übereinander) für entzündbare, giftige oder explosionsgefährliche Stoffe.",
+  "m": "orange Streifen / blaue Kegel",
+  "e": "",
+  "src": "Fachinfo 2.6/2.7"
+ },
+ {
+  "id": "13-21",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wie ist das Gefahrgut-Unfallverhalten der Fahrzeugbesatzung in den schriftlichen Weisungen (ADR) geregelt?",
+  "a": "Bremsen, Motor aus, Batterie trennen; Zündquellen vermeiden; Einsatzkräfte verständigen; Warnweste anlegen und Warnzeichen aufstellen; Beförderungspapiere bereithalten; nicht in ausgelaufene Stoffe treten, auf der dem Wind zugewandten Seite aufhalten; Entstehungsbrände an Reifen, Bremsen, Motor ggf. löschen, aber Brände in Ladeabteilen nicht; Eintritt in Gewässer/Kanalisation verhindern; Unfallort verlassen; kontaminierte Kleidung ausziehen.",
+  "m": "",
+  "e": "",
+  "src": "Basis 12.2 Präsentation"
+ },
+ {
+  "id": "13-22",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Welche Arbeitsplatz-Warnzeichen (ASR A1.3) gibt es?",
+  "a": "Warnung vor explosionsgefährlichen Stoffen, radioaktiven Stoffen/ionisierender Strahlung, Biogefährdung, giftigen Stoffen, feuergefährlichen Stoffen, ätzenden Stoffen, Gefahren durch Aufladen von Batterien, brandfördernden Stoffen, Gasflaschen, explosionsfähiger Atmosphäre.",
+  "m": "gelbes Dreieck + Symbol",
+  "e": "",
+  "src": "Fachinfo 3.1"
+ },
+ {
+  "id": "13-23",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was bedeuten die Gefahrengruppen I, II, III nach FwDV 500?",
+  "a": "I: Einsatzkräfte dürfen ohne Sonderausrüstung tätig werden; zur Vermeidung von Inkorporation soll Atemschutz getragen werden (kann entfallen, wenn Inkorporation ausgeschlossen). II: nur mit Sonderausrüstung und unter besonderer Überwachung und Dekontamination/Desinfektion. III: wie II und zusätzlich Anwesenheit einer sachkundigen Person nötig, die Gefährdung und Schutzmaßnahmen beurteilt.",
+  "m": "I ohne – II mit Sonder + Dekon – III zusätzlich Sachkundiger",
+  "e": "Buchstaben A, B, C stehen für atomar, biologisch, chemisch (IA, IIB, IIIC …). A-Einteilung nach Strahlenschutzverordnung; C-Bereiche werden selten so beschildert (keine verbindlichen Vorgaben). Bei Kennzeichnung IB bis IIIB kann die Sicherheitsstufe/Risikogruppe 1–4 angegeben sein.",
+  "src": "Fachinfo 3.2"
+ },
+ {
+  "id": "13-24",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Welche Risikogruppen gibt es bei biologischen Stoffen und wie hängen sie mit Gefahrengruppen IB–IIIB zusammen?",
+  "a": "Risikogruppe 1: Krankheit beim Menschen unwahrscheinlich. 2: kann Krankheit hervorrufen, Verbreitung unwahrscheinlich, Vorbeugung/Behandlung möglich. 3: schwere Krankheit, Verbreitung möglich, Vorbeugung/Behandlung normalerweise möglich. 4: schwere Krankheit, große Verbreitungsgefahr, normalerweise keine wirksame Behandlung. Zuordnung: IB = Stufe 1; IIB = Stufe 2 (und 3**); IIIB = Stufe 3 und 4.",
+  "m": "1 harmlos – 4 gefährlich ohne Therapie",
+  "e": "",
+  "src": "Fachinfo Anhang B"
+ },
+ {
+  "id": "13-25",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Welche Farben haben Rohrleitungen nach DIN 2403?",
+  "a": "Wasser grün (Gruppe 1); Wasserdampf rot (2); Luft grau (3); brennbare Gase gelb mit rotem Zusatz (4); nichtbrennbare Gase gelb mit schwarzem Zusatz (5); Säuren orange (6); Laugen violett (7); brennbare Flüssigkeiten/Feststoffe braun mit rot (8); nichtbrennbare Flüssigkeiten/Feststoffe braun mit schwarz (9); Sauerstoff blau (0).",
+  "m": "Wasser grün, Dampf rot, Luft grau, Gas gelb, Säure orange, Lauge violett, Flüssigkeit braun, O₂ blau",
+  "e": "Kennzeichnung nach TRGS 201; Details in DIN 2403.",
+  "src": "Fachinfo 3.3"
+ },
+ {
+  "id": "13-26",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was sind Munitionsbrandklassen?",
+  "a": "Militärische Kennzeichnung von Anlagen mit Explosivstoffgefahr: Klasse 1 Massenexplosion, Druckwirkung, Splitter/Wurfstücke; 2 Explosion, Splitter/Wurfstücke; 3 teilweise Explosion, starke Rauch-/Nebelbildung, Massenfeuer; 4 Feuer und Energiefreisetzung (Hitze), geringer Funkenflug.",
+  "m": "1 schlimmster – 4 mildester",
+  "e": "",
+  "src": "Fachinfo 3.4"
+ },
+ {
+  "id": "13-27",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was ist das GHS und was bedeuten die Signalworte?",
+  "a": "Global Harmonisiertes System zur Einstufung und Kennzeichnung gefährlicher Stoffe (CLP-Verordnung (EG) 1272/2008) auf Behältern und Verpackungen; ersetzt die alten orangen EU-Gefahrensymbole. Signalwort „Gefahr“ = schwerwiegendere Gefahrenkategorie, „Achtung“ = weniger schwerwiegend.",
+  "m": "Gefahr > Achtung",
+  "e": "H-Sätze = Gefahrenhinweise, P-Sätze = Sicherheitshinweise (z. B. H225 Flüssigkeit und Dampf leicht entzündbar).",
+  "src": "Fachinfo 4.1"
+ },
+ {
+  "id": "13-28",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was bedeuten die GHS-Symbole GHS01 bis GHS09?",
+  "a": "GHS01 explosiv/selbstzersetzlich/org. Peroxide; GHS02 entzündbar; GHS03 oxidierend; GHS04 Gase unter Druck; GHS05 ätzend/korrosiv; GHS06 akute Toxizität (giftig); GHS07 akute Toxizität leichter/reizend/hautreizend; GHS08 Gesundheitsgefahr (Atemwegssensibilisierung, krebserzeugend, Zielorgan-Toxizität, Aspiration …); GHS09 gewässergefährdend.",
+  "m": "01 Bombe, 02 Flamme, 03 Flamme über Kreis, 04 Gasflasche, 05 Ätzung, 06 Totenkopf, 07 Ausrufezeichen, 08 Gesundheit, 09 Umwelt",
+  "e": "Laut Taschenkarte: GHS04, GHS07 und GHS09 nur mit „Achtung“, GHS06 nur mit „Gefahr“; GHS01, 02, 03, 05, 08 je nach Einstufung „Gefahr“ oder „Achtung“.",
+  "src": "Taschenkarte"
+ },
+ {
+  "id": "13-29",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Welche Schulterfarben haben Gasflaschen nach DIN EN 1089-3?",
+  "a": "Giftige oder ätzende Gase: gelb (z. B. Ammoniak, Chlor, Kohlenmonoxid). Entzündbare Gase: rot (Wasserstoff, Methan). Oxidierende Gase: hellblau. Erstickende Gase: leuchtend grün (Druckluft, Argon, Neon …). Medizinische Gemische/Atemluft: weiß (+ weitere Farben).",
+  "m": "gelb giftig, rot brennt, blau oxidiert, grün erstickt",
+  "e": "Flüssiggas (LPG) ist ausgenommen. Verbindlich ist der Gefahrgutaufkleber auf der Flasche.",
+  "src": "Fachinfo 4.2"
+ },
+ {
+  "id": "13-30",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Welche Farben haben gebräuchliche Gasflaschen (Schulter / Körper)?",
+  "a": "Sauerstoff technisch weiß/blau oder grau; Sauerstoff medizinisch weiß/weiß; Wasserstoff rot/rot; Acetylen kastanienbraun/grau oder kastanienbraun; Kohlendioxid grau/grau; Argon dunkelgrün/grau; Stickstoff schwarz/grau; Helium braun/grau; Druckluft (Arbeitsluft) leuchtend grün/grau; Formiergas rot/grau.",
+  "m": "",
+  "e": "Abweichungen möglich (z. B. leuchtend grün statt schwarz bei Stickstoff). Verbindlich ist das Gefahrgutetikett.",
+  "src": "Fachinfo 4.2"
+ },
+ {
+  "id": "13-31",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was ist der Gefahrendiamant, und woher kommt er?",
+  "a": "Entwicklung der US-amerikanischen NFPA (National Fire Protection Association), kein Bestandteil europäischer Regelwerke. Vier Felder: blau = Gesundheitsgefahr, rot = Brandgefahr, gelb = Reaktionsgefahr, weiß = besondere Hinweise. Ziffern 0 (keine Gefahr) bis 4 (höchste Gefahr).",
+  "m": "blau Gesundheit, rot Feuer, gelb Reaktion, weiß Sonderhinweis",
+  "e": "",
+  "src": "Fachinfo 5"
+ },
+ {
+  "id": "13-32",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was bedeuten die Symbole im weißen Feld des Gefahrendiamanten?",
+  "a": "Leer: Wasser zulässig. W: kein Wasser zum Löschen. OX/OXY: brandfördernd. SA: erstickendes Gas (Simple Asphyxiant). ACID: Säure. ALK: alkalisch. COR: korrosiv. CRY: tiefkalt verflüssigtes Gas. BIO: infektiös. RA/RAD: ionisierende Strahlung.",
+  "m": "W durchgestrichen = kein Wasser",
+  "e": "",
+  "src": "Fachinfo 5"
+ },
+ {
+  "id": "13-33",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wie lauten die Stufen 0–4 beim Gefahrendiamant (Brandgefahr/Flammpunkt)?",
+  "a": "0 keine Entzündungsgefahr; 1 Entzündungsgefahr nur bei Erhitzung, Flammpunkt über 100 °C; 2 bei Erwärmung, Flammpunkt über 35 °C; 3 bei normalen Temperaturen, Flammpunkt 35 °C und darunter; 4 extrem leicht entzündlich bei allen Temperaturen.",
+  "m": "100 – 35 – darunter",
+  "e": "Gesundheit: 1 Atemschutz empfohlen, 2 nur mit Atemschutz und einfacher Schutzkleidung, 3 nur mit voller Schutzkleidung und Atemschutz, 4 jeden Kontakt vermeiden. Reaktion: 1 instabil bei Erhitzung, 2 heftige Reaktion möglich (Löschangriff aus sicherem Abstand), 3 Explosionsgefahr (Sicherheitszone, aus Deckung), 4 große Explosionsgefahr (Gebiet räumen).",
+  "src": "Fachinfo 5"
+ },
+ {
+  "id": "13-34",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wie sind Kontrollbereich und Sperrbereich im Strahlenschutz definiert?",
+  "a": "Kontrollbereich: Dosisleistung > 3 µSv/h, bei 2.000 h Aufenthalt mehr als 6 mSv; Zutritt nur mit amtlichem Dosimeter, Dosiswarngerät und Dosisleistungsmessgerät. Sperrbereich: Dosisleistung > 3 mSv/h; Zutritt nur auf Weisung des Strahlenschutzbeauftragten, wenn betrieblich notwendig oder aus zwingenden Gründen.",
+  "m": "µSv Kontroll – mSv Sperr",
+  "e": "Dosis = Dosisleistung × Zeit.",
+  "src": "Fachinfo 6.1"
+ },
+ {
+  "id": "13-35",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Welche Referenzwerte gelten im A-Einsatz?",
+  "a": "20 mSv je Einsatz und Kalenderjahr zum Schutz von Umwelt oder Sachgütern; 100 mSv zum Schutz von Menschenleben oder Gesundheit; 250 mSv je Einsatz und Leben zur Rettung von Menschenleben, Vermeidung schwerer Schäden oder Katastrophenbekämpfung; in Ausnahmefällen erhöht auf 500 mSv. Über 100 mSv nur Freiwillige, die informiert zugestimmt haben. In der Ausbildung max. 1 mSv pro Jahr.",
+  "m": "20 – 100 – 250 (500)",
+  "e": "Der Einsatzleiter muss die Freiwilligkeit an der Einsatzstelle abfragen.",
+  "src": "Fachinfo Anhang D"
+ },
+ {
+  "id": "13-36",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wie groß sind Gefahrenbereich und Absperrbereich (Dekon-Platz)?",
+  "a": "Gefahrenbereich (rot): kürzester Abstand ca. 50 m, Zutritt nur für Einsatzkräfte unter persönlicher Sonderausrüstung; festlegen, markieren, sichern. Absperrbereich (grün): kürzester Abstand ca. 100 m, Zutritt nur für erforderliche Einsatz- und Unterstützungskräfte, dient als Aufstell-, Bewegungs- und Bereitstellungsfläche.",
+  "m": "rot 50 m, grün 100 m",
+  "e": "Einrichtung auf Befehl des Staffel-/Gruppenführers. Dekon-Platz mit Schwarz- und Weißbereich; Verlassen des Gefahrenbereichs nur über den Dekon-Platz.",
+  "src": "Basis 12.1"
+ },
+ {
+  "id": "13-37",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Was gilt bei Menschenrettung im ABC-Einsatz?",
+  "a": "Es kann eine erhöhte Eigengefährdung in Kauf genommen werden. Nach Entscheidung des Einsatzleiters können Einsatzkräfte zunächst ohne vollständige Sonderausrüstung vorgehen, müssen aber mindestens mit Isoliergeräten (z. B. Pressluftatmer) ausgerüstet sein.",
+  "m": "mindestens Pressluftatmer",
+  "e": "",
+  "src": "Basis 12.1"
+ },
+ {
+  "id": "13-38",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Welche Aufgaben haben angeforderte Spezialkräfte?",
+  "a": "Weitere Einsatzmaßnahmen nach Alarmplan, z. B. Rettungsmaßnahmen mit ABC-Schutzausrüstung, technische Maßnahmen zur Verhinderung der Ausbreitung, Aufbau und Betrieb eines Dekon-Platzes. Der Einsatzleiter fordert sie an.",
+  "m": "Spezialkräfte = Spezialaufgaben",
+  "e": "",
+  "src": "Basis 12.1"
+ },
+ {
+  "id": "13-39",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wie verhält man sich an einer ABC-Einsatzstelle?",
+  "a": "Keine Zündquellen mitführen (Handy, Streichhölzer, Feuerzeug); Gefahrenbereich nur mit angeordneter Schutzausrüstung betreten; Hinweise auf ABC-Gefahrstoffe sofort melden; Einsatzstellenhygiene: im Gefahrenbereich nicht essen, nicht trinken, nicht rauchen; Verlassen nur über den Dekon-Platz; Anzeichen gesundheitlicher Störung oder ungeschützten Kontakt dem Staffel-/Gruppenführer melden; im Zweifel ärztlich untersuchen lassen.",
+  "m": "keine Zündquellen, Hygiene, nur über Dekon",
+  "e": "",
+  "src": "Basis 12.1"
+ },
+ {
+  "id": "13-40",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wer darf Gefahrenbereich und Absperrbereich betreten?",
+  "a": "Den Gefahrenbereich nur auf Befehl des Staffel-/Gruppenführers und mit angeordneter Schutzausrüstung. Den Absperrbereich nur Einsatz- und Unterstützungskräfte.",
+  "m": "Gefahrenbereich nur auf Befehl",
+  "e": "",
+  "src": "Basis 12.1"
+ },
+ {
+  "id": "13-41",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Übung Transportunfall: Kleintransporter prallt gegen Hauswand, farblose Flüssigkeit läuft aus beschädigtem Kanister, Fahrer bewusstlos. Welche Schritte?",
+  "a": "Einsatzstelle absichern, Schaden erkunden, Menschenrettung durchführen, Brandschutz sicherstellen, Beförderungspapier aus dem Führerhaus bergen, festgestellte Kennzeichnung zurückmelden, Ausbreitung der Flüssigkeit verhindern (z. B. Mulde oder Plane), weitere Maßnahmen durch angeforderte Spezialkräfte.",
+  "m": "GAMS anwenden",
+  "e": "Beispielstoff im Lehrgang: UN 1170 = Ethanol (Ethylalkohol), Klasse 3, Verpackungsgruppe II.",
+  "src": "Basis 12.2"
+ },
+ {
+  "id": "13-42",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Übung Betriebsunfall: Im Lager rieselt weißes Pulver aus beschädigten Kartons, Arbeiter klagen über Atemnot. Welche Schritte?",
+  "a": "Einsatzstelle absichern, Schaden erkunden, betroffenen Bereich räumen, verletzte Arbeiter betreuen, Kennzeichnung zurückmelden, weiteres Ausbreiten des Staubes vermeiden (z. B. mit Folie abdecken), weitere Maßnahmen durch Spezialkräfte (technische Maßnahmen, Einsatzstellenhygiene, Dekon-Platz).",
+  "m": "Räumen, Betreuen, Abdecken",
+  "e": "",
+  "src": "Basis 12.2"
+ },
+ {
+  "id": "13-43",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Welche Aufgaben hat der Truppführer im ABC-Einsatz innerhalb der GAMS-Regel?",
+  "a": "Die vorgehenden Trupps erkennen ABC-Gefahren, melden erkannte Stoffe sofort, verhalten sich an der Einsatzstelle richtig (Dekon 1, Einsatzstellenhygiene) und handeln nach den Erstmaßnahmen. Gefahrenbereich nur auf Befehl und mit Schutzausrüstung.",
+  "m": "erkennen, melden, Hygiene",
+  "e": "Lernziel von Basis 12.2: Verhalten vorgehender Trupps beim Erkennen von ABC-Gefahren.",
+  "src": "Basis 12.2"
+ },
+ {
+  "id": "13-44",
+  "mod": "Modul 13 · ABC-Gefahrstoffe",
+  "q": "Wo werden C-Gefahrstoffe im Transport gekennzeichnet (Klasse 2, 3, 8)?",
+  "a": "Gefahrzettel/Großzettel der jeweiligen Klasse auf Versandstücken und Fahrzeugen; auf der orangen Tafel beginnt die Gefahrnummer mit der Klassenziffer (z. B. 2 Gase, 3 entzündbare Flüssigkeiten wie Diesel, 8 ätzende wie Natronlauge/Salzsäure). Klasse 9: keine vorgeschriebene Kennzeichnung an Gebäuden.",
+  "m": "",
+  "e": "Zusatzzeichen: Umweltgefährdend, erwärmte Stoffe (≥ 100 °C flüssig/≥ 240 °C fest), Erstickungsgefahr durch Kühlmittel, begaste Container (Zutritt verboten), Asbest („Achtung enthält Asbest“), Marine Pollutant.",
+  "src": "Basis 12.1 Präsentation"
+ }
+]
