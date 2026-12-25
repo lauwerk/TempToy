@@ -14,7 +14,13 @@ body{max-width:640px;margin:0 auto;padding:0 12px 40px}
 header{padding:16px 4px 6px}
 h1{font-size:20px;margin:0;letter-spacing:-.02em}
 .sub{color:var(--mute);font-size:13px}
-#modSel,#modeSel{width:100%;margin:8px 0 0;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:15px;font-weight:600;color:var(--ink)}
+.filters{display:flex;gap:10px;align-items:stretch;margin:8px 0 0}
+.fsel{display:flex;flex-direction:column;gap:6px;width:62%;max-width:250px}
+#modSel,#modeSel{width:100%;margin:0;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:14px;font-weight:600;color:var(--ink);text-align:left}
+.exam{display:flex;flex-direction:column;flex:1;max-width:130px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.exam button{flex:1;border:0;background:#fff;font:inherit;font-size:13px;font-weight:700;color:var(--mute);padding:4px 8px;cursor:pointer}
+.exam button+button{border-top:1px solid var(--line)}
+.exam button.on{background:var(--ink);color:#fff}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
 .chip{padding:6px 11px;border-radius:99px;border:1px solid var(--line);background:#fff;font-size:13px;font-weight:600;color:var(--mute)}
 .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
@@ -57,6 +63,7 @@ h1{font-size:20px;margin:0;letter-spacing:-.02em}
   <h1>🧯 Lernkarten Feuerwehr MTA</h1>
   <div class="sub" id="sub"></div>
 </header>
+<div class="filters"><div class="fsel">
 <select id="modSel" aria-label="Modul wählen"></select>
 <select id="modeSel" aria-label="Stufe wählen" title="Stufe">
   <option value="due">Fällige (Stufe 0 bis 2)</option>
@@ -66,6 +73,11 @@ h1{font-size:20px;margin:0;letter-spacing:-.02em}
   <option value="s2">Stufe 2 – Einmal richtig</option>
   <option value="s3">Stufe 3 – Sitzt, zweimal richtig</option>
 </select>
+</div>
+<div class="exam" id="exam" role="group" aria-label="Prüfung">
+  <button type="button" data-e="z" title="Nur Basismodul-Inhalte (Module 01–16, Prüfungsaufgaben)">Zwischen&shy;prüfung</button>
+  <button type="button" data-e="a" title="Alle Karten inkl. Ergänzungsmodulen und Modul 17">Abschluss&shy;prüfung</button>
+</div></div>
 <div class="stats">
   <div class="stat"><b id="s0">0</b><span>Stufe 0<br>Neu</span></div>
   <div class="stat"><b id="s1">0</b><span>Stufe 1<br>Schwierig</span></div>
@@ -87,7 +99,7 @@ h1{font-size:20px;margin:0;letter-spacing:-.02em}
 "use strict";
 var KEY="lernkarten-feuerwehr-v1";
 /* Stufen: 0 neu, 1 schwierig (zuletzt falsch), 2 einmal richtig, 3 zweimal richtig = sitzt, nicht mehr fällig */
-var CARDS=[], S={v:2,p:{},mod:"*",mode:"due",shuffle:0};
+var CARDS=[], S={v:2,exam:"z",p:{},mod:"*",mode:"due",shuffle:0};
 var queue=[], cur=null, flipped=false;
 var $=function(i){return document.getElementById(i)};
 function today(){return Math.floor(Date.now()/86400000)}
@@ -100,11 +112,12 @@ function load(){
   var d=null,m=location.hash.match(/^#s=(.+)$/);
   if(m){try{d=JSON.parse(decodeURIComponent(escape(atob(m[1]))))}catch(e){}}
   if(!d){try{d=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}}
-  if(d&&d.p){S.p=d.p;if(!d.v){Object.keys(S.p).forEach(function(k){var x=S.p[k];if(x.b>=1){x.b=(x.b===1&&x.w>0)?1:Math.min(3,x.b+1)}})}if(d.mode==="hard")d.mode="s1";S.mod=d.mod||"*";S.mode=d.mode||"due";S.shuffle=d.shuffle||0}
+  if(d&&d.p){S.p=d.p;if(!d.v){Object.keys(S.p).forEach(function(k){var x=S.p[k];if(x.b>=1){x.b=(x.b===1&&x.w>0)?1:Math.min(3,x.b+1)}})}if(d.mode==="hard")d.mode="s1";S.mod=d.mod||"*";S.mode=d.mode||"due";S.exam=d.exam||"z";S.shuffle=d.shuffle||0}
 }
 function st(c){return S.p[c.id]||{b:0,d:0,w:0}}
-function mods(){var r=[];CARDS.forEach(function(c){if(r.indexOf(c.mod)<0)r.push(c.mod)});return r}
-function pool(){return CARDS.filter(function(c){return S.mod==="*"||c.mod===S.mod})}
+function inScope(c){return S.exam==="a"||!/^(Ergänzungsmodul|Modul 17)/.test(c.mod)}
+function mods(){var r=[];CARDS.filter(inScope).forEach(function(c){if(r.indexOf(c.mod)<0)r.push(c.mod)});return r}
+function pool(){return CARDS.filter(function(c){return inScope(c)&&(S.mod==="*"||c.mod===S.mod)})}
 function build(){
   var t=today(),p=pool();
   if(S.mode==="all")queue=p.slice();
@@ -121,13 +134,18 @@ function render(){
   pool().forEach(function(c){cnt[Math.min(3,st(c).b)]++});
   for(var i=0;i<4;i++)$("s"+i).textContent=cnt[i];
   var tot=cnt[0]+cnt[1]+cnt[2]+cnt[3];$("prog").style.width=(tot?Math.round(cnt[3]/tot*100):0)+"%";
-  $("sub").textContent=all.length+" Karten · tippen zum Umdrehen · Stand wird automatisch gespeichert";
+  $("sub").textContent=CARDS.filter(inScope).length+" Karten · tippen zum Umdrehen · Stand wird automatisch gespeichert";
   var ms=$("modSel");
-  if(!ms.options.length){
+  if(ms.dataset.exam!==S.exam){
+    ms.textContent="";ms.dataset.exam=S.exam;
+    if(S.mod!=="*"&&mods().indexOf(S.mod)<0)S.mod="*";
     [["*","Alle Module"]].concat(mods().map(function(m){return[m,m]})).forEach(function(x){
       var o=document.createElement("option");o.value=x[0];o.textContent=x[1];ms.appendChild(o)});
     ms.onchange=function(){S.mod=ms.value;save();build()}}
   ms.value=S.mod;
+  Array.prototype.forEach.call($("exam").children,function(b){
+    b.className=b.dataset.e===S.exam?"on":"";
+    b.onclick=function(){if(S.exam===b.dataset.e)return;S.exam=b.dataset.e;if(S.mod!=="*"&&mods().indexOf(S.mod)<0)S.mod="*";save();build()}});
   var md=$("modeSel");md.value=S.mode;md.onchange=function(){S.mode=md.value;save();build()};
   var deck=$("deck");deck.textContent="";
   if(!cur){deck.appendChild(el("div","empty",S.mode==="due"?"Nichts mehr fällig 🎉 – wähle „Alle Stufen“ oder Stufe 3 zum Wiederholen.":"Keine Karten in dieser Auswahl."));return}
